@@ -1,0 +1,10 @@
+{
+  "num_classes": 11,
+  "image_size": 224,
+  "seeds": [0, 1, 2],
+  "epochs_per_ga_evaluation": 6,
+  "epochs_final_training": 20,
+  "ga": {"pop_size": 10, "generations": 8, "tournament_k": 3,
+         "crossover_rate": 0.8, "mutation_rate": 0.2, "elitism": 1, "seed": 0},
+  "random_search_evals": 80
+}

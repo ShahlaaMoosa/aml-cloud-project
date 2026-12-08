@@ -1,0 +1,7 @@
+# Pin exact versions after your first successful run: run `pip freeze | grep -E "torch|torchvision|scikit-learn|numpy|matplotlib|pillow"`
+torch
+torchvision
+scikit-learn
+numpy
+matplotlib
+pillow
