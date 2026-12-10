@@ -1,0 +1,280 @@
+path,reason
+Ac/Ac-N005.jpg,Visually matching scene with conflicting class labels; pair(s) 110
+Ac/Ac-N006.jpg,Visually matching scene with conflicting class labels; pair(s) 65
+Ac/Ac-N013.jpg,Visually matching scene with conflicting class labels; pair(s) 4
+Ac/Ac-N017.jpg,Visually matching scene with conflicting class labels; pair(s) 154
+Ac/Ac-N023.jpg,Visually matching scene with conflicting class labels; pair(s) 111
+Ac/Ac-N058.jpg,Visually matching scene with conflicting class labels; pair(s) 66
+Ac/Ac-N059.jpg,Visually matching scene with conflicting class labels; pair(s) 67
+Ac/Ac-N154.jpg,Visually matching scene with conflicting class labels; pair(s) 68
+Ac/Ac-N155.jpg,Visually matching scene with conflicting class labels; pair(s) 112
+Ac/Ac-N156.jpg,Visually matching scene with conflicting class labels; pair(s) 5
+Ac/Ac-N171.jpg,"Visually matching scene with conflicting class labels; pair(s) 69, 113"
+Ac/Ac-N181.jpg,Visually matching scene with conflicting class labels; pair(s) 6
+Ac/Ac-N182.jpg,Visually matching scene with conflicting class labels; pair(s) 7
+Ac/Ac-N183.jpg,Visually matching scene with conflicting class labels; pair(s) 114
+Ac/Ac-N186.jpg,identical image labelled Ac/As: label conflict
+Ac/Ac-N192.jpg,Visually matching scene with conflicting class labels; pair(s) 8
+Ac/Ac-N202.jpg,identical image labelled Ac/As: label conflict
+Ac/Ac-N206.jpg,Visually matching scene with conflicting class labels; pair(s) 9
+Ac/Ac-N208.jpg,Visually matching scene with conflicting class labels; pair(s) 70
+Ac/Ac-N216.jpg,Visually matching scene with conflicting class labels; pair(s) 130
+As/As-N003.jpg,Visually matching scene with conflicting class labels; pair(s) 71
+As/As-N010.jpg,Visually matching scene with conflicting class labels; pair(s) 72
+As/As-N014.jpg,Visually matching scene with conflicting class labels; pair(s) 65
+As/As-N019.jpg,Visually matching scene with conflicting class labels; pair(s) 10
+As/As-N028.jpg,Visually matching scene with conflicting class labels; pair(s) 73
+As/As-N032.jpg,Visually matching scene with conflicting class labels; pair(s) 11
+As/As-N043.jpg,"Visually matching scene with conflicting class labels; pair(s) 12, 74"
+As/As-N075.jpg,Visually matching scene with conflicting class labels; pair(s) 13
+As/As-N085.jpg,exact duplicate of As/As-N082.jpg (that copy is kept)
+As/As-N092.jpg,Visually matching scene with conflicting class labels; pair(s) 75
+As/As-N093.jpg,Visually matching scene with conflicting class labels; pair(s) 76
+As/As-N108.jpg,Visually matching scene with conflicting class labels; pair(s) 116
+As/As-N110.jpg,Visually matching scene with conflicting class labels; pair(s) 14
+As/As-N111.jpg,"Visually matching scene with conflicting class labels; pair(s) 117, 118"
+As/As-N112.jpg,"Visually matching scene with conflicting class labels; pair(s) 131, 132"
+As/As-N134.jpg,Visually matching scene with conflicting class labels; pair(s) 119
+As/As-N136.jpg,Visually matching scene with conflicting class labels; pair(s) 77
+As/As-N137.jpg,Visually matching scene with conflicting class labels; pair(s) 120
+As/As-N139.jpg,identical image labelled Ac/As: label conflict
+As/As-N141.jpg,"Visually matching scene with conflicting class labels; pair(s) 78, 115"
+As/As-N145.jpg,Visually matching scene with conflicting class labels; pair(s) 15
+As/As-N148.jpg,Visually matching scene with conflicting class labels; pair(s) 79
+As/As-N149.jpg,Visually matching scene with conflicting class labels; pair(s) 16
+As/As-N150.jpg,Visually matching scene with conflicting class labels; pair(s) 7
+As/As-N152.jpg,Visually matching scene with conflicting class labels; pair(s) 80
+As/As-N159.jpg,Visually matching scene with conflicting class labels; pair(s) 17
+As/As-N175.jpg,identical image labelled Ac/As: label conflict
+Cb/Cb-N007.jpg,Visually matching scene with conflicting class labels; pair(s) 17
+Cb/Cb-N019.jpg,Visually matching scene with conflicting class labels; pair(s) 79
+Cb/Cb-N064.jpg,Visually matching scene with conflicting class labels; pair(s) 18
+Cb/Cb-N068.jpg,Visually matching scene with conflicting class labels; pair(s) 19
+Cb/Cb-N082.jpg,Visually matching scene with conflicting class labels; pair(s) 11
+Cb/Cb-N113.jpg,Visually matching scene with conflicting class labels; pair(s) 20
+Cb/Cb-N120.jpg,exact duplicate of Cb/Cb-N035.jpg (that copy is kept)
+Cb/Cb-N143.jpg,Visually matching scene with conflicting class labels; pair(s) 21
+Cb/Cb-N145.jpg,Visually matching scene with conflicting class labels; pair(s) 22
+Cb/Cb-N164.jpg,exact duplicate of Cb/Cb-N151.jpg (that copy is kept)
+Cb/Cb-N186.jpg,exact duplicate of Cb/Cb-N158.jpg (that copy is kept)
+Cb/Cb-N202.jpg,"Visually matching scene with conflicting class labels; pair(s) 23, 81"
+Cb/Cb-N212.jpg,Visually matching scene with conflicting class labels; pair(s) 10
+Cb/Cb-N213.jpg,Visually matching scene with conflicting class labels; pair(s) 24
+Cb/Cb-N214.jpg,Visually matching scene with conflicting class labels; pair(s) 25
+Cb/Cb-N219.jpg,Visually matching scene with conflicting class labels; pair(s) 26
+Cb/Cb-N222.jpg,Visually matching scene with conflicting class labels; pair(s) 82
+Cb/Cb-N225.jpg,exact duplicate of Cb/Cb-N217.jpg (that copy is kept)
+Cb/Cb-N228.jpg,exact duplicate of Cb/Cb-N084.jpg (that copy is kept)
+Cb/Cb-N230.jpg,Visually matching scene with conflicting class labels; pair(s) 83
+Cb/Cb-N240.jpg,exact duplicate of Cb/Cb-N073.jpg (that copy is kept)
+Cc/Cc-N012.jpg,Visually matching scene with conflicting class labels; pair(s) 27
+Cc/Cc-N020.jpg,Visually matching scene with conflicting class labels; pair(s) 144
+Cc/Cc-N023.jpg,Visually matching scene with conflicting class labels; pair(s) 28
+Cc/Cc-N026.jpg,Visually matching scene with conflicting class labels; pair(s) 121
+Cc/Cc-N027.jpg,"Visually matching scene with conflicting class labels; pair(s) 84, 134"
+Cc/Cc-N029.jpg,Visually matching scene with conflicting class labels; pair(s) 4
+Cc/Cc-N032.jpg,Visually matching scene with conflicting class labels; pair(s) 66
+Cc/Cc-N033.jpg,Visually matching scene with conflicting class labels; pair(s) 67
+Cc/Cc-N046.jpg,Visually matching scene with conflicting class labels; pair(s) 68
+Cc/Cc-N047.jpg,Visually matching scene with conflicting class labels; pair(s) 112
+Cc/Cc-N052.jpg,Visually matching scene with conflicting class labels; pair(s) 5
+Cc/Cc-N092.jpg,"Visually matching scene with conflicting class labels; pair(s) 85, 86"
+Cc/Cc-N109.jpg,"Visually matching scene with conflicting class labels; pair(s) 69, 135"
+Cc/Cc-N121.jpg,Visually matching scene with conflicting class labels; pair(s) 136
+Cc/Cc-N122.jpg,Visually matching scene with conflicting class labels; pair(s) 29
+Cc/Cc-N131.jpg,Visually matching scene with conflicting class labels; pair(s) 120
+Cc/Cc-N132.jpg,Visually matching scene with conflicting class labels; pair(s) 30
+Cc/Cc-N133.jpg,Visually matching scene with conflicting class labels; pair(s) 8
+Cc/Cc-N144.jpg,Visually matching scene with conflicting class labels; pair(s) 9
+Cc/Cc-N148.jpg,Visually matching scene with conflicting class labels; pair(s) 137
+Cc/Cc-N165.jpg,Visually matching scene with conflicting class labels; pair(s) 31
+Cc/Cc-N174.jpg,Visually matching scene with conflicting class labels; pair(s) 32
+Cc/Cc-N176.jpg,Visually matching scene with conflicting class labels; pair(s) 87
+Cc/Cc-N177.jpg,Visually matching scene with conflicting class labels; pair(s) 163
+Cc/Cc-N179.jpg,identical image labelled Cc/Cs: label conflict
+Cc/Cc-N180.jpg,Visually matching scene with conflicting class labels; pair(s) 88
+Cc/Cc-N189.jpg,Visually matching scene with conflicting class labels; pair(s) 33
+Cc/Cc-N251.jpg,exact duplicate of Cc/Cc-N250.jpg (that copy is kept)
+Cc/Cc-N262.jpg,exact duplicate of Cc/Cc-N261.jpg (that copy is kept)
+Ci/Ci-N003.jpg,Visually matching scene with conflicting class labels; pair(s) 73
+Ci/Ci-N005.jpg,Visually matching scene with conflicting class labels; pair(s) 34
+Ci/Ci-N013.jpg,Visually matching scene with conflicting class labels; pair(s) 35
+Ci/Ci-N024.jpg,Visually matching scene with conflicting class labels; pair(s) 36
+Ci/Ci-N033.jpg,Visually matching scene with conflicting class labels; pair(s) 37
+Ci/Ci-N035.jpg,Visually matching scene with conflicting class labels; pair(s) 38
+Ci/Ci-N042.jpg,"Visually matching scene with conflicting class labels; pair(s) 23, 89"
+Ci/Ci-N059.jpg,"Visually matching scene with conflicting class labels; pair(s) 85, 90"
+Ci/Ci-N062.jpg,Visually matching scene with conflicting class labels; pair(s) 39
+Ci/Ci-N074.jpg,Visually matching scene with conflicting class labels; pair(s) 14
+Ci/Ci-N079.jpg,"Visually matching scene with conflicting class labels; pair(s) 40, 117"
+Ci/Ci-N083.jpg,"Visually matching scene with conflicting class labels; pair(s) 41, 131"
+Cs/Cs-N004.jpg,Visually matching scene with conflicting class labels; pair(s) 92
+Cs/Cs-N010.jpg,Visually matching scene with conflicting class labels; pair(s) 146
+Cs/Cs-N016.jpg,Visually matching scene with conflicting class labels; pair(s) 122
+Cs/Cs-N022.jpg,Visually matching scene with conflicting class labels; pair(s) 42
+Cs/Cs-N023.jpg,Visually matching scene with conflicting class labels; pair(s) 43
+Cs/Cs-N030.jpg,Visually matching scene with conflicting class labels; pair(s) 154
+Cs/Cs-N038.jpg,Visually matching scene with conflicting class labels; pair(s) 44
+Cs/Cs-N039.jpg,Visually matching scene with conflicting class labels; pair(s) 45
+Cs/Cs-N042.jpg,Visually matching scene with conflicting class labels; pair(s) 46
+Cs/Cs-N043.jpg,Visually matching scene with conflicting class labels; pair(s) 47
+Cs/Cs-N049.jpg,Visually matching scene with conflicting class labels; pair(s) 27
+Cs/Cs-N072.jpg,Visually matching scene with conflicting class labels; pair(s) 144
+Cs/Cs-N081.jpg,Visually matching scene with conflicting class labels; pair(s) 28
+Cs/Cs-N087.jpg,Visually matching scene with conflicting class labels; pair(s) 12
+Cs/Cs-N094.jpg,"Visually matching scene with conflicting class labels; pair(s) 134, 147"
+Cs/Cs-N113.jpg,Visually matching scene with conflicting class labels; pair(s) 48
+Cs/Cs-N114.jpg,Visually matching scene with conflicting class labels; pair(s) 74
+Cs/Cs-N124.jpg,Visually matching scene with conflicting class labels; pair(s) 75
+Cs/Cs-N125.jpg,Visually matching scene with conflicting class labels; pair(s) 76
+Cs/Cs-N136.jpg,"Visually matching scene with conflicting class labels; pair(s) 86, 90"
+Cs/Cs-N150.jpg,Visually matching scene with conflicting class labels; pair(s) 39
+Cs/Cs-N153.jpg,"Visually matching scene with conflicting class labels; pair(s) 40, 118"
+Cs/Cs-N155.jpg,"Visually matching scene with conflicting class labels; pair(s) 41, 132"
+Cs/Cs-N164.jpg,Visually matching scene with conflicting class labels; pair(s) 49
+Cs/Cs-N166.jpg,Visually matching scene with conflicting class labels; pair(s) 136
+Cs/Cs-N167.jpg,Visually matching scene with conflicting class labels; pair(s) 29
+Cs/Cs-N173.jpg,Visually matching scene with conflicting class labels; pair(s) 50
+Cs/Cs-N175.jpg,Visually matching scene with conflicting class labels; pair(s) 119
+Cs/Cs-N215.jpg,Visually matching scene with conflicting class labels; pair(s) 31
+Cs/Cs-N228.jpg,Visually matching scene with conflicting class labels; pair(s) 32
+Cs/Cs-N234.jpg,Visually matching scene with conflicting class labels; pair(s) 87
+Cs/Cs-N236.jpg,Visually matching scene with conflicting class labels; pair(s) 163
+Cs/Cs-N241.jpg,Visually matching scene with conflicting class labels; pair(s) 88
+Cs/Cs-N242.jpg,Visually matching scene with conflicting class labels; pair(s) 33
+Cs/Cs-N244.jpg,identical image labelled Cc/Cs: label conflict
+Ct/Ct-N128.jpg,Visually matching scene with conflicting class labels; pair(s) 36
+Cu/Cu-N003.jpg,Visually matching scene with conflicting class labels; pair(s) 111
+Cu/Cu-N004.jpg,Visually matching scene with conflicting class labels; pair(s) 93
+Cu/Cu-N007.jpg,Visually matching scene with conflicting class labels; pair(s) 25
+Cu/Cu-N008.jpg,Visually matching scene with conflicting class labels; pair(s) 80
+Cu/Cu-N017.jpg,Visually matching scene with conflicting class labels; pair(s) 22
+Cu/Cu-N018.jpg,Visually matching scene with conflicting class labels; pair(s) 94
+Cu/Cu-N021.jpg,Visually matching scene with conflicting class labels; pair(s) 51
+Cu/Cu-N023.jpg,Visually matching scene with conflicting class labels; pair(s) 21
+Cu/Cu-N026.jpg,Visually matching scene with conflicting class labels; pair(s) 24
+Cu/Cu-N036.jpg,Visually matching scene with conflicting class labels; pair(s) 26
+Cu/Cu-N037.jpg,exact duplicate of Cu/Cu-N019.jpg (that copy is kept)
+Cu/Cu-N039.jpg,exact duplicate of Cu/Cu-N029.jpg (that copy is kept)
+Cu/Cu-N048.jpg,Visually matching scene with conflicting class labels; pair(s) 82
+Cu/Cu-N049.jpg,Visually matching scene with conflicting class labels; pair(s) 18
+Cu/Cu-N058.jpg,Visually matching scene with conflicting class labels; pair(s) 83
+Cu/Cu-N060.jpg,Visually matching scene with conflicting class labels; pair(s) 34
+Cu/Cu-N063.jpg,Visually matching scene with conflicting class labels; pair(s) 20
+Cu/Cu-N086.jpg,"Visually matching scene with conflicting class labels; pair(s) 42, 50"
+Cu/Cu-N088.jpg,"Visually matching scene with conflicting class labels; pair(s) 43, 48"
+Cu/Cu-N164.jpg,Visually matching scene with conflicting class labels; pair(s) 35
+Cu/Cu-N171.jpg,exact duplicate of Cu/Cu-N031.jpg (that copy is kept)
+Cu/Cu-N173.jpg,Visually matching scene with conflicting class labels; pair(s) 19
+Cu/Cu-N176.jpg,exact duplicate of Cu/Cu-N050.jpg (that copy is kept)
+Cu/Cu-N178.jpg,exact duplicate of Cu/Cu-N038.jpg (that copy is kept)
+Cu/Cu-N180.jpg,Visually matching scene with conflicting class labels; pair(s) 110
+Cu/Cu-N182.jpg,Visually matching scene with conflicting class labels; pair(s) 16
+Ns/Ns-N001.jpg,Visually matching scene with conflicting class labels; pair(s) 95
+Ns/Ns-N003.jpg,Visually matching scene with conflicting class labels; pair(s) 96
+Ns/Ns-N004.jpg,"Visually matching scene with conflicting class labels; pair(s) 52, 139"
+Ns/Ns-N006.jpg,Visually matching scene with conflicting class labels; pair(s) 53
+Ns/Ns-N009.jpg,Visually matching scene with conflicting class labels; pair(s) 54
+Ns/Ns-N011.jpg,Visually matching scene with conflicting class labels; pair(s) 123
+Ns/Ns-N012.jpg,Visually matching scene with conflicting class labels; pair(s) 124
+Ns/Ns-N022.jpg,Visually matching scene with conflicting class labels; pair(s) 55
+Ns/Ns-N025.jpg,Visually matching scene with conflicting class labels; pair(s) 56
+Ns/Ns-N026.jpg,Visually matching scene with conflicting class labels; pair(s) 57
+Ns/Ns-N038.jpg,Visually matching scene with conflicting class labels; pair(s) 97
+Ns/Ns-N039.jpg,Visually matching scene with conflicting class labels; pair(s) 58
+Ns/Ns-N040.jpg,Visually matching scene with conflicting class labels; pair(s) 98
+Ns/Ns-N056.jpg,Visually matching scene with conflicting class labels; pair(s) 99
+Ns/Ns-N057.jpg,Visually matching scene with conflicting class labels; pair(s) 141
+Ns/Ns-N058.jpg,Visually matching scene with conflicting class labels; pair(s) 125
+Ns/Ns-N059.jpg,Visually matching scene with conflicting class labels; pair(s) 126
+Ns/Ns-N060.jpg,Visually matching scene with conflicting class labels; pair(s) 100
+Ns/Ns-N061.jpg,Visually matching scene with conflicting class labels; pair(s) 127
+Ns/Ns-N062.jpg,Visually matching scene with conflicting class labels; pair(s) 101
+Ns/Ns-N063.jpg,Visually matching scene with conflicting class labels; pair(s) 102
+Ns/Ns-N064.jpg,Visually matching scene with conflicting class labels; pair(s) 59
+Ns/Ns-N065.jpg,Visually matching scene with conflicting class labels; pair(s) 142
+Ns/Ns-N066.jpg,Visually matching scene with conflicting class labels; pair(s) 103
+Ns/Ns-N067.jpg,Visually matching scene with conflicting class labels; pair(s) 60
+Ns/Ns-N087.jpg,Visually matching scene with conflicting class labels; pair(s) 116
+Ns/Ns-N090.jpg,"Visually matching scene with conflicting class labels; pair(s) 113, 135"
+Ns/Ns-N093.jpg,Visually matching scene with conflicting class labels; pair(s) 61
+Ns/Ns-N094.jpg,Visually matching scene with conflicting class labels; pair(s) 114
+Ns/Ns-N100.jpg,Visually matching scene with conflicting class labels; pair(s) 77
+Ns/Ns-N111.jpg,Visually matching scene with conflicting class labels; pair(s) 30
+Ns/Ns-N112.jpg,Visually matching scene with conflicting class labels; pair(s) 62
+Ns/Ns-N137.jpg,Visually matching scene with conflicting class labels; pair(s) 70
+Ns/Ns-N175.jpg,Visually matching scene with conflicting class labels; pair(s) 63
+Ns/Ns-N177.jpg,Visually matching scene with conflicting class labels; pair(s) 104
+Ns/Ns-N206.jpg,Visually matching scene with conflicting class labels; pair(s) 105
+Sc/Sc-N007.jpg,Visually matching scene with conflicting class labels; pair(s) 106
+Sc/Sc-N013.jpg,Visually matching scene with conflicting class labels; pair(s) 150
+Sc/Sc-N023.jpg,Visually matching scene with conflicting class labels; pair(s) 92
+Sc/Sc-N030.jpg,"Visually matching scene with conflicting class labels; pair(s) 81, 89"
+Sc/Sc-N044.jpg,"Visually matching scene with conflicting class labels; pair(s) 139, 143"
+Sc/Sc-N071.jpg,Visually matching scene with conflicting class labels; pair(s) 6
+Sc/Sc-N079.jpg,Visually matching scene with conflicting class labels; pair(s) 122
+Sc/Sc-N099.jpg,Visually matching scene with conflicting class labels; pair(s) 72
+Sc/Sc-N117.jpg,Visually matching scene with conflicting class labels; pair(s) 128
+Sc/Sc-N119.jpg,Visually matching scene with conflicting class labels; pair(s) 169
+Sc/Sc-N120.jpg,Visually matching scene with conflicting class labels; pair(s) 107
+Sc/Sc-N141.jpg,Visually matching scene with conflicting class labels; pair(s) 151
+Sc/Sc-N142.jpg,Visually matching scene with conflicting class labels; pair(s) 108
+Sc/Sc-N143.jpg,Visually matching scene with conflicting class labels; pair(s) 152
+Sc/Sc-N145.jpg,Visually matching scene with conflicting class labels; pair(s) 71
+Sc/Sc-N189.jpg,Visually matching scene with conflicting class labels; pair(s) 54
+Sc/Sc-N213.jpg,Visually matching scene with conflicting class labels; pair(s) 93
+Sc/Sc-N230.jpg,Visually matching scene with conflicting class labels; pair(s) 123
+Sc/Sc-N231.jpg,Visually matching scene with conflicting class labels; pair(s) 124
+Sc/Sc-N256.jpg,Visually matching scene with conflicting class labels; pair(s) 44
+Sc/Sc-N257.jpg,Visually matching scene with conflicting class labels; pair(s) 45
+Sc/Sc-N259.jpg,Visually matching scene with conflicting class labels; pair(s) 109
+Sc/Sc-N272.jpg,Visually matching scene with conflicting class labels; pair(s) 64
+Sc/Sc-N277.jpg,Visually matching scene with conflicting class labels; pair(s) 51
+Sc/Sc-N284.jpg,"Visually matching scene with conflicting class labels; pair(s) 55, 105"
+Sc/Sc-N293.jpg,Visually matching scene with conflicting class labels; pair(s) 46
+Sc/Sc-N310.jpg,Visually matching scene with conflicting class labels; pair(s) 56
+Sc/Sc-N311.jpg,Visually matching scene with conflicting class labels; pair(s) 57
+Sc/Sc-N315.jpg,Visually matching scene with conflicting class labels; pair(s) 47
+St/St-N004.jpg,Visually matching scene with conflicting class labels; pair(s) 106
+St/St-N008.jpg,Visually matching scene with conflicting class labels; pair(s) 95
+St/St-N011.jpg,Visually matching scene with conflicting class labels; pair(s) 96
+St/St-N012.jpg,Visually matching scene with conflicting class labels; pair(s) 150
+St/St-N021.jpg,"Visually matching scene with conflicting class labels; pair(s) 52, 143"
+St/St-N023.jpg,Visually matching scene with conflicting class labels; pair(s) 146
+St/St-N038.jpg,Visually matching scene with conflicting class labels; pair(s) 128
+St/St-N039.jpg,Visually matching scene with conflicting class labels; pair(s) 169
+St/St-N041.jpg,Visually matching scene with conflicting class labels; pair(s) 107
+St/St-N044.jpg,Visually matching scene with conflicting class labels; pair(s) 151
+St/St-N045.jpg,Visually matching scene with conflicting class labels; pair(s) 108
+St/St-N046.jpg,Visually matching scene with conflicting class labels; pair(s) 152
+St/St-N047.jpg,Visually matching scene with conflicting class labels; pair(s) 53
+St/St-N053.jpg,Visually matching scene with conflicting class labels; pair(s) 109
+St/St-N054.jpg,Visually matching scene with conflicting class labels; pair(s) 64
+St/St-N082.jpg,Visually matching scene with conflicting class labels; pair(s) 97
+St/St-N083.jpg,"Visually matching scene with conflicting class labels; pair(s) 58, 61"
+St/St-N084.jpg,Visually matching scene with conflicting class labels; pair(s) 98
+St/St-N088.jpg,Visually matching scene with conflicting class labels; pair(s) 94
+St/St-N113.jpg,Visually matching scene with conflicting class labels; pair(s) 13
+St/St-N114.jpg,Visually matching scene with conflicting class labels; pair(s) 99
+St/St-N115.jpg,Visually matching scene with conflicting class labels; pair(s) 141
+St/St-N116.jpg,Visually matching scene with conflicting class labels; pair(s) 125
+St/St-N118.jpg,Visually matching scene with conflicting class labels; pair(s) 126
+St/St-N119.jpg,Visually matching scene with conflicting class labels; pair(s) 100
+St/St-N120.jpg,Visually matching scene with conflicting class labels; pair(s) 127
+St/St-N121.jpg,Visually matching scene with conflicting class labels; pair(s) 101
+St/St-N122.jpg,Visually matching scene with conflicting class labels; pair(s) 102
+St/St-N123.jpg,"Visually matching scene with conflicting class labels; pair(s) 59, 62"
+St/St-N124.jpg,Visually matching scene with conflicting class labels; pair(s) 121
+St/St-N125.jpg,"Visually matching scene with conflicting class labels; pair(s) 84, 147"
+St/St-N126.jpg,Visually matching scene with conflicting class labels; pair(s) 142
+St/St-N128.jpg,Visually matching scene with conflicting class labels; pair(s) 103
+St/St-N129.jpg,Visually matching scene with conflicting class labels; pair(s) 60
+St/St-N157.jpg,Visually matching scene with conflicting class labels; pair(s) 37
+St/St-N159.jpg,Visually matching scene with conflicting class labels; pair(s) 38
+St/St-N165.jpg,Visually matching scene with conflicting class labels; pair(s) 49
+St/St-N171.jpg,"Visually matching scene with conflicting class labels; pair(s) 78, 129, 133"
+St/St-N172.jpg,Visually matching scene with conflicting class labels; pair(s) 15
+St/St-N182.jpg,Visually matching scene with conflicting class labels; pair(s) 137
+St/St-N185.jpg,Visually matching scene with conflicting class labels; pair(s) 63
+St/St-N186.jpg,Visually matching scene with conflicting class labels; pair(s) 104
+St/St-N192.jpg,Visually matching scene with conflicting class labels; pair(s) 130

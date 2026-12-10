@@ -1,0 +1,1428 @@
+{
+  "settings": {
+    "seed": 42,
+    "val": 0.15,
+    "test": 0.15,
+    "phash_dist": 8,
+    "exclusions_file": "data/excluded_images.csv"
+  },
+  "dataset_fingerprint_sha256": "eb59d63375786db01805aec3143024ccc634c582be90db76cf5f120253e21812",
+  "counts": {
+    "images_found": 2543,
+    "excluded": 279,
+    "used": 2264,
+    "groups": 2229,
+    "multi_image_groups": 31,
+    "images_in_multi_image_groups": 66,
+    "largest_group": 3
+  },
+  "split_sizes": {
+    "train": 1586,
+    "val": 337,
+    "test": 341
+  },
+  "split_percent": {
+    "train": 70.05,
+    "val": 14.89,
+    "test": 15.06
+  },
+  "class_counts": {
+    "train": {
+      "Ac": 140,
+      "As": 113,
+      "Cb": 155,
+      "Cc": 168,
+      "Ci": 89,
+      "Cs": 176,
+      "Ct": 140,
+      "Cu": 109,
+      "Ns": 167,
+      "Sc": 218,
+      "St": 111
+    },
+    "val": {
+      "Ac": 30,
+      "As": 24,
+      "Cb": 33,
+      "Cc": 35,
+      "Ci": 19,
+      "Cs": 37,
+      "Ct": 28,
+      "Cu": 24,
+      "Ns": 36,
+      "Sc": 46,
+      "St": 25
+    },
+    "test": {
+      "Ac": 31,
+      "As": 24,
+      "Cb": 33,
+      "Cc": 36,
+      "Ci": 19,
+      "Cs": 39,
+      "Ct": 31,
+      "Cu": 23,
+      "Ns": 35,
+      "Sc": 47,
+      "St": 23
+    }
+  },
+  "max_class_share_deviation_pct_points": 0.48,
+  "excluded": [
+    {
+      "path": "Ac/Ac-N005.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 110"
+    },
+    {
+      "path": "Ac/Ac-N006.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 65"
+    },
+    {
+      "path": "Ac/Ac-N013.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 4"
+    },
+    {
+      "path": "Ac/Ac-N017.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 154"
+    },
+    {
+      "path": "Ac/Ac-N023.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 111"
+    },
+    {
+      "path": "Ac/Ac-N058.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 66"
+    },
+    {
+      "path": "Ac/Ac-N059.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 67"
+    },
+    {
+      "path": "Ac/Ac-N154.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 68"
+    },
+    {
+      "path": "Ac/Ac-N155.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 112"
+    },
+    {
+      "path": "Ac/Ac-N156.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 5"
+    },
+    {
+      "path": "Ac/Ac-N171.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 69, 113"
+    },
+    {
+      "path": "Ac/Ac-N181.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 6"
+    },
+    {
+      "path": "Ac/Ac-N182.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 7"
+    },
+    {
+      "path": "Ac/Ac-N183.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 114"
+    },
+    {
+      "path": "Ac/Ac-N186.jpg",
+      "reason": "identical image labelled Ac/As: label conflict"
+    },
+    {
+      "path": "Ac/Ac-N192.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 8"
+    },
+    {
+      "path": "Ac/Ac-N202.jpg",
+      "reason": "identical image labelled Ac/As: label conflict"
+    },
+    {
+      "path": "Ac/Ac-N206.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 9"
+    },
+    {
+      "path": "Ac/Ac-N208.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 70"
+    },
+    {
+      "path": "Ac/Ac-N216.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 130"
+    },
+    {
+      "path": "As/As-N003.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 71"
+    },
+    {
+      "path": "As/As-N010.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 72"
+    },
+    {
+      "path": "As/As-N014.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 65"
+    },
+    {
+      "path": "As/As-N019.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 10"
+    },
+    {
+      "path": "As/As-N028.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 73"
+    },
+    {
+      "path": "As/As-N032.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 11"
+    },
+    {
+      "path": "As/As-N043.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 12, 74"
+    },
+    {
+      "path": "As/As-N075.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 13"
+    },
+    {
+      "path": "As/As-N085.jpg",
+      "reason": "exact duplicate of As/As-N082.jpg (that copy is kept)"
+    },
+    {
+      "path": "As/As-N092.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 75"
+    },
+    {
+      "path": "As/As-N093.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 76"
+    },
+    {
+      "path": "As/As-N108.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 116"
+    },
+    {
+      "path": "As/As-N110.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 14"
+    },
+    {
+      "path": "As/As-N111.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 117, 118"
+    },
+    {
+      "path": "As/As-N112.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 131, 132"
+    },
+    {
+      "path": "As/As-N134.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 119"
+    },
+    {
+      "path": "As/As-N136.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 77"
+    },
+    {
+      "path": "As/As-N137.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 120"
+    },
+    {
+      "path": "As/As-N139.jpg",
+      "reason": "identical image labelled Ac/As: label conflict"
+    },
+    {
+      "path": "As/As-N141.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 78, 115"
+    },
+    {
+      "path": "As/As-N145.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 15"
+    },
+    {
+      "path": "As/As-N148.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 79"
+    },
+    {
+      "path": "As/As-N149.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 16"
+    },
+    {
+      "path": "As/As-N150.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 7"
+    },
+    {
+      "path": "As/As-N152.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 80"
+    },
+    {
+      "path": "As/As-N159.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 17"
+    },
+    {
+      "path": "As/As-N175.jpg",
+      "reason": "identical image labelled Ac/As: label conflict"
+    },
+    {
+      "path": "Cb/Cb-N007.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 17"
+    },
+    {
+      "path": "Cb/Cb-N019.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 79"
+    },
+    {
+      "path": "Cb/Cb-N064.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 18"
+    },
+    {
+      "path": "Cb/Cb-N068.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 19"
+    },
+    {
+      "path": "Cb/Cb-N082.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 11"
+    },
+    {
+      "path": "Cb/Cb-N113.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 20"
+    },
+    {
+      "path": "Cb/Cb-N120.jpg",
+      "reason": "exact duplicate of Cb/Cb-N035.jpg (that copy is kept)"
+    },
+    {
+      "path": "Cb/Cb-N143.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 21"
+    },
+    {
+      "path": "Cb/Cb-N145.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 22"
+    },
+    {
+      "path": "Cb/Cb-N164.jpg",
+      "reason": "exact duplicate of Cb/Cb-N151.jpg (that copy is kept)"
+    },
+    {
+      "path": "Cb/Cb-N186.jpg",
+      "reason": "exact duplicate of Cb/Cb-N158.jpg (that copy is kept)"
+    },
+    {
+      "path": "Cb/Cb-N202.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 23, 81"
+    },
+    {
+      "path": "Cb/Cb-N212.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 10"
+    },
+    {
+      "path": "Cb/Cb-N213.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 24"
+    },
+    {
+      "path": "Cb/Cb-N214.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 25"
+    },
+    {
+      "path": "Cb/Cb-N219.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 26"
+    },
+    {
+      "path": "Cb/Cb-N222.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 82"
+    },
+    {
+      "path": "Cb/Cb-N225.jpg",
+      "reason": "exact duplicate of Cb/Cb-N217.jpg (that copy is kept)"
+    },
+    {
+      "path": "Cb/Cb-N228.jpg",
+      "reason": "exact duplicate of Cb/Cb-N084.jpg (that copy is kept)"
+    },
+    {
+      "path": "Cb/Cb-N230.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 83"
+    },
+    {
+      "path": "Cb/Cb-N240.jpg",
+      "reason": "exact duplicate of Cb/Cb-N073.jpg (that copy is kept)"
+    },
+    {
+      "path": "Cc/Cc-N012.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 27"
+    },
+    {
+      "path": "Cc/Cc-N020.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 144"
+    },
+    {
+      "path": "Cc/Cc-N023.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 28"
+    },
+    {
+      "path": "Cc/Cc-N026.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 121"
+    },
+    {
+      "path": "Cc/Cc-N027.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 84, 134"
+    },
+    {
+      "path": "Cc/Cc-N029.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 4"
+    },
+    {
+      "path": "Cc/Cc-N032.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 66"
+    },
+    {
+      "path": "Cc/Cc-N033.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 67"
+    },
+    {
+      "path": "Cc/Cc-N046.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 68"
+    },
+    {
+      "path": "Cc/Cc-N047.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 112"
+    },
+    {
+      "path": "Cc/Cc-N052.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 5"
+    },
+    {
+      "path": "Cc/Cc-N092.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 85, 86"
+    },
+    {
+      "path": "Cc/Cc-N109.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 69, 135"
+    },
+    {
+      "path": "Cc/Cc-N121.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 136"
+    },
+    {
+      "path": "Cc/Cc-N122.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 29"
+    },
+    {
+      "path": "Cc/Cc-N131.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 120"
+    },
+    {
+      "path": "Cc/Cc-N132.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 30"
+    },
+    {
+      "path": "Cc/Cc-N133.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 8"
+    },
+    {
+      "path": "Cc/Cc-N144.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 9"
+    },
+    {
+      "path": "Cc/Cc-N148.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 137"
+    },
+    {
+      "path": "Cc/Cc-N165.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 31"
+    },
+    {
+      "path": "Cc/Cc-N174.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 32"
+    },
+    {
+      "path": "Cc/Cc-N176.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 87"
+    },
+    {
+      "path": "Cc/Cc-N177.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 163"
+    },
+    {
+      "path": "Cc/Cc-N179.jpg",
+      "reason": "identical image labelled Cc/Cs: label conflict"
+    },
+    {
+      "path": "Cc/Cc-N180.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 88"
+    },
+    {
+      "path": "Cc/Cc-N189.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 33"
+    },
+    {
+      "path": "Cc/Cc-N251.jpg",
+      "reason": "exact duplicate of Cc/Cc-N250.jpg (that copy is kept)"
+    },
+    {
+      "path": "Cc/Cc-N262.jpg",
+      "reason": "exact duplicate of Cc/Cc-N261.jpg (that copy is kept)"
+    },
+    {
+      "path": "Ci/Ci-N003.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 73"
+    },
+    {
+      "path": "Ci/Ci-N005.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 34"
+    },
+    {
+      "path": "Ci/Ci-N013.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 35"
+    },
+    {
+      "path": "Ci/Ci-N024.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 36"
+    },
+    {
+      "path": "Ci/Ci-N033.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 37"
+    },
+    {
+      "path": "Ci/Ci-N035.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 38"
+    },
+    {
+      "path": "Ci/Ci-N042.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 23, 89"
+    },
+    {
+      "path": "Ci/Ci-N059.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 85, 90"
+    },
+    {
+      "path": "Ci/Ci-N062.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 39"
+    },
+    {
+      "path": "Ci/Ci-N074.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 14"
+    },
+    {
+      "path": "Ci/Ci-N079.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 40, 117"
+    },
+    {
+      "path": "Ci/Ci-N083.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 41, 131"
+    },
+    {
+      "path": "Cs/Cs-N004.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 92"
+    },
+    {
+      "path": "Cs/Cs-N010.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 146"
+    },
+    {
+      "path": "Cs/Cs-N016.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 122"
+    },
+    {
+      "path": "Cs/Cs-N022.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 42"
+    },
+    {
+      "path": "Cs/Cs-N023.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 43"
+    },
+    {
+      "path": "Cs/Cs-N030.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 154"
+    },
+    {
+      "path": "Cs/Cs-N038.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 44"
+    },
+    {
+      "path": "Cs/Cs-N039.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 45"
+    },
+    {
+      "path": "Cs/Cs-N042.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 46"
+    },
+    {
+      "path": "Cs/Cs-N043.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 47"
+    },
+    {
+      "path": "Cs/Cs-N049.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 27"
+    },
+    {
+      "path": "Cs/Cs-N072.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 144"
+    },
+    {
+      "path": "Cs/Cs-N081.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 28"
+    },
+    {
+      "path": "Cs/Cs-N087.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 12"
+    },
+    {
+      "path": "Cs/Cs-N094.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 134, 147"
+    },
+    {
+      "path": "Cs/Cs-N113.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 48"
+    },
+    {
+      "path": "Cs/Cs-N114.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 74"
+    },
+    {
+      "path": "Cs/Cs-N124.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 75"
+    },
+    {
+      "path": "Cs/Cs-N125.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 76"
+    },
+    {
+      "path": "Cs/Cs-N136.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 86, 90"
+    },
+    {
+      "path": "Cs/Cs-N150.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 39"
+    },
+    {
+      "path": "Cs/Cs-N153.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 40, 118"
+    },
+    {
+      "path": "Cs/Cs-N155.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 41, 132"
+    },
+    {
+      "path": "Cs/Cs-N164.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 49"
+    },
+    {
+      "path": "Cs/Cs-N166.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 136"
+    },
+    {
+      "path": "Cs/Cs-N167.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 29"
+    },
+    {
+      "path": "Cs/Cs-N173.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 50"
+    },
+    {
+      "path": "Cs/Cs-N175.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 119"
+    },
+    {
+      "path": "Cs/Cs-N215.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 31"
+    },
+    {
+      "path": "Cs/Cs-N228.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 32"
+    },
+    {
+      "path": "Cs/Cs-N234.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 87"
+    },
+    {
+      "path": "Cs/Cs-N236.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 163"
+    },
+    {
+      "path": "Cs/Cs-N241.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 88"
+    },
+    {
+      "path": "Cs/Cs-N242.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 33"
+    },
+    {
+      "path": "Cs/Cs-N244.jpg",
+      "reason": "identical image labelled Cc/Cs: label conflict"
+    },
+    {
+      "path": "Ct/Ct-N128.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 36"
+    },
+    {
+      "path": "Cu/Cu-N003.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 111"
+    },
+    {
+      "path": "Cu/Cu-N004.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 93"
+    },
+    {
+      "path": "Cu/Cu-N007.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 25"
+    },
+    {
+      "path": "Cu/Cu-N008.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 80"
+    },
+    {
+      "path": "Cu/Cu-N017.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 22"
+    },
+    {
+      "path": "Cu/Cu-N018.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 94"
+    },
+    {
+      "path": "Cu/Cu-N021.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 51"
+    },
+    {
+      "path": "Cu/Cu-N023.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 21"
+    },
+    {
+      "path": "Cu/Cu-N026.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 24"
+    },
+    {
+      "path": "Cu/Cu-N036.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 26"
+    },
+    {
+      "path": "Cu/Cu-N037.jpg",
+      "reason": "exact duplicate of Cu/Cu-N019.jpg (that copy is kept)"
+    },
+    {
+      "path": "Cu/Cu-N039.jpg",
+      "reason": "exact duplicate of Cu/Cu-N029.jpg (that copy is kept)"
+    },
+    {
+      "path": "Cu/Cu-N048.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 82"
+    },
+    {
+      "path": "Cu/Cu-N049.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 18"
+    },
+    {
+      "path": "Cu/Cu-N058.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 83"
+    },
+    {
+      "path": "Cu/Cu-N060.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 34"
+    },
+    {
+      "path": "Cu/Cu-N063.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 20"
+    },
+    {
+      "path": "Cu/Cu-N086.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 42, 50"
+    },
+    {
+      "path": "Cu/Cu-N088.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 43, 48"
+    },
+    {
+      "path": "Cu/Cu-N164.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 35"
+    },
+    {
+      "path": "Cu/Cu-N171.jpg",
+      "reason": "exact duplicate of Cu/Cu-N031.jpg (that copy is kept)"
+    },
+    {
+      "path": "Cu/Cu-N173.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 19"
+    },
+    {
+      "path": "Cu/Cu-N176.jpg",
+      "reason": "exact duplicate of Cu/Cu-N050.jpg (that copy is kept)"
+    },
+    {
+      "path": "Cu/Cu-N178.jpg",
+      "reason": "exact duplicate of Cu/Cu-N038.jpg (that copy is kept)"
+    },
+    {
+      "path": "Cu/Cu-N180.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 110"
+    },
+    {
+      "path": "Cu/Cu-N182.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 16"
+    },
+    {
+      "path": "Ns/Ns-N001.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 95"
+    },
+    {
+      "path": "Ns/Ns-N003.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 96"
+    },
+    {
+      "path": "Ns/Ns-N004.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 52, 139"
+    },
+    {
+      "path": "Ns/Ns-N006.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 53"
+    },
+    {
+      "path": "Ns/Ns-N009.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 54"
+    },
+    {
+      "path": "Ns/Ns-N011.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 123"
+    },
+    {
+      "path": "Ns/Ns-N012.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 124"
+    },
+    {
+      "path": "Ns/Ns-N022.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 55"
+    },
+    {
+      "path": "Ns/Ns-N025.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 56"
+    },
+    {
+      "path": "Ns/Ns-N026.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 57"
+    },
+    {
+      "path": "Ns/Ns-N038.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 97"
+    },
+    {
+      "path": "Ns/Ns-N039.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 58"
+    },
+    {
+      "path": "Ns/Ns-N040.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 98"
+    },
+    {
+      "path": "Ns/Ns-N056.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 99"
+    },
+    {
+      "path": "Ns/Ns-N057.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 141"
+    },
+    {
+      "path": "Ns/Ns-N058.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 125"
+    },
+    {
+      "path": "Ns/Ns-N059.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 126"
+    },
+    {
+      "path": "Ns/Ns-N060.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 100"
+    },
+    {
+      "path": "Ns/Ns-N061.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 127"
+    },
+    {
+      "path": "Ns/Ns-N062.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 101"
+    },
+    {
+      "path": "Ns/Ns-N063.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 102"
+    },
+    {
+      "path": "Ns/Ns-N064.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 59"
+    },
+    {
+      "path": "Ns/Ns-N065.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 142"
+    },
+    {
+      "path": "Ns/Ns-N066.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 103"
+    },
+    {
+      "path": "Ns/Ns-N067.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 60"
+    },
+    {
+      "path": "Ns/Ns-N087.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 116"
+    },
+    {
+      "path": "Ns/Ns-N090.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 113, 135"
+    },
+    {
+      "path": "Ns/Ns-N093.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 61"
+    },
+    {
+      "path": "Ns/Ns-N094.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 114"
+    },
+    {
+      "path": "Ns/Ns-N100.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 77"
+    },
+    {
+      "path": "Ns/Ns-N111.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 30"
+    },
+    {
+      "path": "Ns/Ns-N112.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 62"
+    },
+    {
+      "path": "Ns/Ns-N137.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 70"
+    },
+    {
+      "path": "Ns/Ns-N175.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 63"
+    },
+    {
+      "path": "Ns/Ns-N177.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 104"
+    },
+    {
+      "path": "Ns/Ns-N206.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 105"
+    },
+    {
+      "path": "Sc/Sc-N007.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 106"
+    },
+    {
+      "path": "Sc/Sc-N013.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 150"
+    },
+    {
+      "path": "Sc/Sc-N023.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 92"
+    },
+    {
+      "path": "Sc/Sc-N030.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 81, 89"
+    },
+    {
+      "path": "Sc/Sc-N044.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 139, 143"
+    },
+    {
+      "path": "Sc/Sc-N071.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 6"
+    },
+    {
+      "path": "Sc/Sc-N079.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 122"
+    },
+    {
+      "path": "Sc/Sc-N099.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 72"
+    },
+    {
+      "path": "Sc/Sc-N117.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 128"
+    },
+    {
+      "path": "Sc/Sc-N119.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 169"
+    },
+    {
+      "path": "Sc/Sc-N120.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 107"
+    },
+    {
+      "path": "Sc/Sc-N141.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 151"
+    },
+    {
+      "path": "Sc/Sc-N142.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 108"
+    },
+    {
+      "path": "Sc/Sc-N143.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 152"
+    },
+    {
+      "path": "Sc/Sc-N145.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 71"
+    },
+    {
+      "path": "Sc/Sc-N189.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 54"
+    },
+    {
+      "path": "Sc/Sc-N213.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 93"
+    },
+    {
+      "path": "Sc/Sc-N230.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 123"
+    },
+    {
+      "path": "Sc/Sc-N231.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 124"
+    },
+    {
+      "path": "Sc/Sc-N256.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 44"
+    },
+    {
+      "path": "Sc/Sc-N257.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 45"
+    },
+    {
+      "path": "Sc/Sc-N259.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 109"
+    },
+    {
+      "path": "Sc/Sc-N272.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 64"
+    },
+    {
+      "path": "Sc/Sc-N277.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 51"
+    },
+    {
+      "path": "Sc/Sc-N284.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 55, 105"
+    },
+    {
+      "path": "Sc/Sc-N293.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 46"
+    },
+    {
+      "path": "Sc/Sc-N310.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 56"
+    },
+    {
+      "path": "Sc/Sc-N311.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 57"
+    },
+    {
+      "path": "Sc/Sc-N315.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 47"
+    },
+    {
+      "path": "St/St-N004.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 106"
+    },
+    {
+      "path": "St/St-N008.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 95"
+    },
+    {
+      "path": "St/St-N011.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 96"
+    },
+    {
+      "path": "St/St-N012.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 150"
+    },
+    {
+      "path": "St/St-N021.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 52, 143"
+    },
+    {
+      "path": "St/St-N023.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 146"
+    },
+    {
+      "path": "St/St-N038.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 128"
+    },
+    {
+      "path": "St/St-N039.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 169"
+    },
+    {
+      "path": "St/St-N041.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 107"
+    },
+    {
+      "path": "St/St-N044.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 151"
+    },
+    {
+      "path": "St/St-N045.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 108"
+    },
+    {
+      "path": "St/St-N046.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 152"
+    },
+    {
+      "path": "St/St-N047.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 53"
+    },
+    {
+      "path": "St/St-N053.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 109"
+    },
+    {
+      "path": "St/St-N054.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 64"
+    },
+    {
+      "path": "St/St-N082.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 97"
+    },
+    {
+      "path": "St/St-N083.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 58, 61"
+    },
+    {
+      "path": "St/St-N084.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 98"
+    },
+    {
+      "path": "St/St-N088.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 94"
+    },
+    {
+      "path": "St/St-N113.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 13"
+    },
+    {
+      "path": "St/St-N114.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 99"
+    },
+    {
+      "path": "St/St-N115.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 141"
+    },
+    {
+      "path": "St/St-N116.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 125"
+    },
+    {
+      "path": "St/St-N118.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 126"
+    },
+    {
+      "path": "St/St-N119.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 100"
+    },
+    {
+      "path": "St/St-N120.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 127"
+    },
+    {
+      "path": "St/St-N121.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 101"
+    },
+    {
+      "path": "St/St-N122.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 102"
+    },
+    {
+      "path": "St/St-N123.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 59, 62"
+    },
+    {
+      "path": "St/St-N124.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 121"
+    },
+    {
+      "path": "St/St-N125.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 84, 147"
+    },
+    {
+      "path": "St/St-N126.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 142"
+    },
+    {
+      "path": "St/St-N128.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 103"
+    },
+    {
+      "path": "St/St-N129.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 60"
+    },
+    {
+      "path": "St/St-N157.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 37"
+    },
+    {
+      "path": "St/St-N159.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 38"
+    },
+    {
+      "path": "St/St-N165.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 49"
+    },
+    {
+      "path": "St/St-N171.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 78, 129, 133"
+    },
+    {
+      "path": "St/St-N172.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 15"
+    },
+    {
+      "path": "St/St-N182.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 137"
+    },
+    {
+      "path": "St/St-N185.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 63"
+    },
+    {
+      "path": "St/St-N186.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 104"
+    },
+    {
+      "path": "St/St-N192.jpg",
+      "reason": "Visually matching scene with conflicting class labels; pair(s) 130"
+    }
+  ],
+  "multi_image_groups": [
+    {
+      "partition": "train",
+      "members": [
+        "Ac/Ac-N008.jpg",
+        "Ac/Ac-N032.jpg"
+      ]
+    },
+    {
+      "partition": "test",
+      "members": [
+        "Ac/Ac-N027.jpg",
+        "Ac/Ac-N028.jpg"
+      ]
+    },
+    {
+      "partition": "train",
+      "members": [
+        "As/As-N018.jpg",
+        "As/As-N078.jpg"
+      ]
+    },
+    {
+      "partition": "train",
+      "members": [
+        "Cc/Cc-N048.jpg",
+        "Cc/Cc-N200.jpg"
+      ]
+    },
+    {
+      "partition": "train",
+      "members": [
+        "Cc/Cc-N054.jpg",
+        "Cc/Cc-N187.jpg"
+      ]
+    },
+    {
+      "partition": "train",
+      "members": [
+        "Cc/Cc-N062.jpg",
+        "Ci/Ci-N110.jpg",
+        "Ct/Ct-N066.jpg"
+      ]
+    },
+    {
+      "partition": "train",
+      "members": [
+        "Cc/Cc-N190.jpg",
+        "Cc/Cc-N253.jpg"
+      ]
+    },
+    {
+      "partition": "train",
+      "members": [
+        "Cc/Cc-N201.jpg",
+        "Cc/Cc-N218.jpg"
+      ]
+    },
+    {
+      "partition": "train",
+      "members": [
+        "Ci/Ci-N009.jpg",
+        "Ci/Ci-N043.jpg"
+      ]
+    },
+    {
+      "partition": "test",
+      "members": [
+        "Cs/Cs-N011.jpg",
+        "Cs/Cs-N111.jpg"
+      ]
+    },
+    {
+      "partition": "train",
+      "members": [
+        "Cs/Cs-N089.jpg",
+        "Cs/Cs-N171.jpg"
+      ]
+    },
+    {
+      "partition": "test",
+      "members": [
+        "Cs/Cs-N090.jpg",
+        "Cs/Cs-N109.jpg"
+      ]
+    },
+    {
+      "partition": "train",
+      "members": [
+        "Cs/Cs-N132.jpg",
+        "Cs/Cs-N256.jpg"
+      ]
+    },
+    {
+      "partition": "train",
+      "members": [
+        "Cs/Cs-N235.jpg",
+        "Cs/Cs-N266.jpg"
+      ]
+    },
+    {
+      "partition": "train",
+      "members": [
+        "Cs/Cs-N258.jpg",
+        "Cs/Cs-N259.jpg"
+      ]
+    },
+    {
+      "partition": "train",
+      "members": [
+        "Ct/Ct-N027.jpg",
+        "Ct/Ct-N157.jpg",
+        "Ct/Ct-N183.jpg"
+      ]
+    },
+    {
+      "partition": "test",
+      "members": [
+        "Ct/Ct-N030.jpg",
+        "Ct/Ct-N175.jpg"
+      ]
+    },
+    {
+      "partition": "test",
+      "members": [
+        "Ct/Ct-N049.jpg",
+        "Ct/Ct-N095.jpg",
+        "Sc/Sc-N318.jpg"
+      ]
+    },
+    {
+      "partition": "train",
+      "members": [
+        "Ct/Ct-N070.jpg",
+        "Ct/Ct-N071.jpg"
+      ]
+    },
+    {
+      "partition": "train",
+      "members": [
+        "Ct/Ct-N072.jpg",
+        "Ct/Ct-N073.jpg"
+      ]
+    },
+    {
+      "partition": "train",
+      "members": [
+        "Ct/Ct-N086.jpg",
+        "Ct/Ct-N087.jpg"
+      ]
+    },
+    {
+      "partition": "train",
+      "members": [
+        "Cu/Cu-N177.jpg",
+        "Ns/Ns-N036.jpg"
+      ]
+    },
+    {
+      "partition": "val",
+      "members": [
+        "Ns/Ns-N013.jpg",
+        "Ns/Ns-N072.jpg"
+      ]
+    },
+    {
+      "partition": "train",
+      "members": [
+        "Ns/Ns-N017.jpg",
+        "Sc/Sc-N005.jpg"
+      ]
+    },
+    {
+      "partition": "train",
+      "members": [
+        "Ns/Ns-N021.jpg",
+        "Ns/Ns-N070.jpg"
+      ]
+    },
+    {
+      "partition": "train",
+      "members": [
+        "Ns/Ns-N029.jpg",
+        "Ns/Ns-N097.jpg"
+      ]
+    },
+    {
+      "partition": "train",
+      "members": [
+        "Ns/Ns-N123.jpg",
+        "Ns/Ns-N265.jpg"
+      ]
+    },
+    {
+      "partition": "train",
+      "members": [
+        "Ns/Ns-N203.jpg",
+        "Ns/Ns-N227.jpg",
+        "Ns/Ns-N267.jpg"
+      ]
+    },
+    {
+      "partition": "val",
+      "members": [
+        "Ns/Ns-N254.jpg",
+        "Ns/Ns-N262.jpg"
+      ]
+    },
+    {
+      "partition": "train",
+      "members": [
+        "Sc/Sc-N246.jpg",
+        "Sc/Sc-N247.jpg"
+      ]
+    },
+    {
+      "partition": "val",
+      "members": [
+        "St/St-N094.jpg",
+        "St/St-N096.jpg"
+      ]
+    }
+  ],
+  "validation": {
+    "passed": true,
+    "checks": [
+      "files exist",
+      "labels match folders",
+      "no image in two partitions",
+      "all used images present, no excluded image",
+      "no duplicate pair split across partitions",
+      "every class in every partition",
+      "same seed gives the same split"
+    ]
+  },
+  "environment": {
+    "python": "3.13.18",
+    "numpy": "2.4.6"
+  }
+}
