@@ -3,13 +3,17 @@
 1) Review duplicates (writes evidence to results/duplicates/, never touches data/splits.json):
        python scripts/split_data.py --review
 2) Split, after the review decisions are saved in data/excluded_images.csv (columns: path,reason):
-       python scripts/split_data.py
+       python scripts/split_data.py --phash_dist 8 --seed 42 [--related data/related_pairs.csv]
+   The exact command used for the committed data/splits.json is in the README (Run order).
 
 Duplicate groups - all images of a group go to the SAME partition, so nothing leaks between train/val/test:
   * exact duplicates: same file bytes (MD5) or same decoded pixels (MD5 of the RGB array)
   * near-duplicates : perceptual hash (pHash, same algorithm as the imagehash package) differing in at most
                       --phash_dist of 64 bits, also comparing each image with the MIRROR image of the other
 Nothing is deleted. An image is left out only if data/excluded_images.csv lists it with a reason.
+Manually confirmed related pairs beyond the pHash threshold (same capture event) can be listed in a CSV
+(--related, columns: path_a,path_b,reason). They are applied AFTER the stratified draw: every other image keeps
+its partition, and each related set moves to the partition that already holds most of it (fewest moves).
 Output format is unchanged for src/dataset.py:
     {"classes": [...], "seed": 42, "train": [[relative_path, label], ...], "val": [...], "test": [...]}
 """
@@ -244,6 +248,64 @@ def load_exclusions(path, items):
     return excluded
 
 
+def load_related(path, items_used):
+    """Manually confirmed related pairs (same capture event) that pHash did not group."""
+    if not path:
+        return []
+    index = {p: k for k, (p, _) in enumerate(items_used)}
+    related = []
+    with open(path, newline="", encoding="utf-8-sig") as f:
+        for row in csv.DictReader(f):
+            pa, pb = (row.get("path_a") or "").strip(), (row.get("path_b") or "").strip()
+            reason = (row.get("reason") or "").strip()
+            if pa not in index or pb not in index:
+                sys.exit(f"{path}: '{pa}' / '{pb}' is not a pair of images used in the split")
+            if not reason:
+                sys.exit(f"{path}: no reason given for '{pa}' / '{pb}'")
+            related.append({"i": index[pa], "j": index[pb], "path_a": pa, "path_b": pb, "reason": reason})
+    return related
+
+
+def keep_related_together(split, items_used, groups, related):
+    """Applied after the stratified draw, so every image not linked to a confirmed pair keeps its partition.
+    Each connected set (duplicate groups + confirmed pairs) goes to the partition already holding most of its
+    images (ties: the earlier of train, val, test). This moves the fewest images and never splits a group."""
+    if not related:
+        return split, []
+    order = ("train", "val", "test")
+    where = {p: s for s in order for p, _ in split[s]}
+    label = dict((p, l) for p, l in items_used)
+    parent = list(range(len(items_used)))
+
+    def root(x):
+        while parent[x] != x:
+            parent[x] = parent[parent[x]]
+            x = parent[x]
+        return x
+
+    for g in groups:
+        for k in g[1:]:
+            parent[root(k)] = root(g[0])
+    for p in related:
+        parent[root(p["i"])] = root(p["j"])
+    sets = defaultdict(list)
+    for k in range(len(items_used)):
+        sets[root(k)].append(k)
+    moves = []
+    for members in sets.values():
+        count = Counter(where[items_used[k][0]] for k in members)
+        if len(count) < 2:
+            continue
+        target = min(count, key=lambda s: (-count[s], order.index(s)))
+        moves += [{"path": items_used[k][0], "from": where[items_used[k][0]], "to": target}
+                  for k in members if where[items_used[k][0]] != target]
+    moved = {m["path"] for m in moves}
+    new = {s: [e for e in split[s] if e[0] not in moved] for s in order}
+    for m in sorted(moves, key=lambda m: m["path"]):
+        new[m["to"]].append([m["path"], label[m["path"]]])
+    return new, moves
+
+
 def make_split(items, groups, a):
     """The original stratified split, applied to duplicate groups instead of single images."""
     def group_label(g):                                         # majority label (ties: lowest label)
@@ -295,6 +357,7 @@ def main():
     ap.add_argument("--test", type=float, default=0.15)
     ap.add_argument("--phash_dist", type=int, default=6, help="max pHash distance (bits) that groups near-duplicates")
     ap.add_argument("--exclusions", default="data/excluded_images.csv")
+    ap.add_argument("--related", default="", help="CSV of manually confirmed related pairs (path_a,path_b,reason)")
     ap.add_argument("--review", action="store_true", help="only write duplicate evidence to results/duplicates/")
     ap.add_argument("--overwrite", action="store_true", help="replace an existing splits.json (team decision only)")
     a = ap.parse_args()
@@ -318,10 +381,12 @@ def main():
     items_used, hashes_used = [items[k] for k in keep], [hashes[k] for k in keep]
     pairs_used = [p for p in find_pairs(items_used, hashes_used, a.phash_dist) if linked(p, a.phash_dist)]
     groups = make_groups(len(items_used), pairs_used, a.phash_dist)
+    related = load_related(a.related, items_used)
     split = make_split(items_used, groups, a)
     if split != make_split(items_used, groups, a):
         sys.exit("split is not reproducible - nothing written")
-    problems = validate(split, classes, items_used, excluded, pairs_used, root)
+    split, moves = keep_related_together(split, items_used, groups, related)
+    problems = validate(split, classes, items_used, excluded, pairs_used + related, root)
     if problems:
         print("\n".join("PROBLEM: " + x for x in problems[:20]))
         sys.exit(f"{len(problems)} validation problem(s) - data/splits.json was NOT written")
@@ -356,9 +421,17 @@ def main():
                                                   "same seed gives the same split"]},
         "environment": {"python": platform.python_version(), "numpy": np.__version__},
     }
+    if a.related:                                    # only then: keeps the old report identical without --related
+        report["settings"]["related_file"] = a.related
+        report["validation"]["checks"].append("confirmed related pairs in one partition")
+        report["manual_related_pairs"] = [{"path_a": p["path_a"], "path_b": p["path_b"], "reason": p["reason"]}
+                                          for p in related]
+        report["moved_after_stratified_draw"] = moves
     Path("results").mkdir(exist_ok=True)
     Path("results/split_report.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
 
+    for m in moves:
+        print(f"moved to keep a confirmed related pair together: {m['path']}  {m['from']} -> {m['to']}")
     print(f"\nexcluded {len(excluded)} | used {n_used} | groups {len(groups)} "
           f"({len(multi)} with 2+ images, largest {report['counts']['largest_group']})")
     print("class   " + "  ".join(f"{s:>6}" for s in split))

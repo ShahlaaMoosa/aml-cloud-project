@@ -1,0 +1,229 @@
+pair_id,kind,phash_dist,mirrored,cross_class,grouped,path_a,class_a,path_b,class_b,suggestion
+1,exact_file,0,False,True,True,Ac/Ac-N186.jpg,Ac,As/As-N139.jpg,As,"same image, two labels: exclude all copies"
+2,exact_file,0,False,True,True,Ac/Ac-N202.jpg,Ac,As/As-N175.jpg,As,"same image, two labels: exclude all copies"
+3,exact_file,0,False,True,True,Cc/Cc-N179.jpg,Cc,Cs/Cs-N244.jpg,Cs,"same image, two labels: exclude all copies"
+4,near,0,False,True,True,Ac/Ac-N013.jpg,Ac,Cc/Cc-N029.jpg,Cc,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+5,near,0,False,True,True,Ac/Ac-N156.jpg,Ac,Cc/Cc-N052.jpg,Cc,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+6,near,0,False,True,True,Ac/Ac-N181.jpg,Ac,Sc/Sc-N071.jpg,Sc,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+7,near,0,False,True,True,Ac/Ac-N182.jpg,Ac,As/As-N150.jpg,As,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+8,near,0,False,True,True,Ac/Ac-N192.jpg,Ac,Cc/Cc-N133.jpg,Cc,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+9,near,0,False,True,True,Ac/Ac-N206.jpg,Ac,Cc/Cc-N144.jpg,Cc,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+10,near,0,False,True,True,As/As-N019.jpg,As,Cb/Cb-N212.jpg,Cb,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+11,near,0,False,True,True,As/As-N032.jpg,As,Cb/Cb-N082.jpg,Cb,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+12,near,0,False,True,True,As/As-N043.jpg,As,Cs/Cs-N087.jpg,Cs,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+13,near,0,False,True,True,As/As-N075.jpg,As,St/St-N113.jpg,St,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+14,near,0,False,True,True,As/As-N110.jpg,As,Ci/Ci-N074.jpg,Ci,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+15,near,0,False,True,True,As/As-N145.jpg,As,St/St-N172.jpg,St,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+16,near,0,False,True,True,As/As-N149.jpg,As,Cu/Cu-N182.jpg,Cu,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+17,near,0,False,True,True,As/As-N159.jpg,As,Cb/Cb-N007.jpg,Cb,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+18,near,0,False,True,True,Cb/Cb-N064.jpg,Cb,Cu/Cu-N049.jpg,Cu,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+19,near,0,False,True,True,Cb/Cb-N068.jpg,Cb,Cu/Cu-N173.jpg,Cu,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+20,near,0,False,True,True,Cb/Cb-N113.jpg,Cb,Cu/Cu-N063.jpg,Cu,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+21,near,0,False,True,True,Cb/Cb-N143.jpg,Cb,Cu/Cu-N023.jpg,Cu,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+22,near,0,False,True,True,Cb/Cb-N145.jpg,Cb,Cu/Cu-N017.jpg,Cu,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+23,near,0,False,True,True,Cb/Cb-N202.jpg,Cb,Ci/Ci-N042.jpg,Ci,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+24,near,0,False,True,True,Cb/Cb-N213.jpg,Cb,Cu/Cu-N026.jpg,Cu,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+25,near,0,False,True,True,Cb/Cb-N214.jpg,Cb,Cu/Cu-N007.jpg,Cu,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+26,near,0,False,True,True,Cb/Cb-N219.jpg,Cb,Cu/Cu-N036.jpg,Cu,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+27,near,0,False,True,True,Cc/Cc-N012.jpg,Cc,Cs/Cs-N049.jpg,Cs,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+28,near,0,False,True,True,Cc/Cc-N023.jpg,Cc,Cs/Cs-N081.jpg,Cs,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+29,near,0,False,True,True,Cc/Cc-N122.jpg,Cc,Cs/Cs-N167.jpg,Cs,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+30,near,0,False,True,True,Cc/Cc-N132.jpg,Cc,Ns/Ns-N111.jpg,Ns,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+31,near,0,False,True,True,Cc/Cc-N165.jpg,Cc,Cs/Cs-N215.jpg,Cs,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+32,near,0,False,True,True,Cc/Cc-N174.jpg,Cc,Cs/Cs-N228.jpg,Cs,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+33,near,0,False,True,True,Cc/Cc-N189.jpg,Cc,Cs/Cs-N242.jpg,Cs,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+34,near,0,False,True,True,Ci/Ci-N005.jpg,Ci,Cu/Cu-N060.jpg,Cu,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+35,near,0,False,True,True,Ci/Ci-N013.jpg,Ci,Cu/Cu-N164.jpg,Cu,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+36,near,0,False,True,True,Ci/Ci-N024.jpg,Ci,Ct/Ct-N128.jpg,Ct,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+37,near,0,False,True,True,Ci/Ci-N033.jpg,Ci,St/St-N157.jpg,St,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+38,near,0,False,True,True,Ci/Ci-N035.jpg,Ci,St/St-N159.jpg,St,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+39,near,0,False,True,True,Ci/Ci-N062.jpg,Ci,Cs/Cs-N150.jpg,Cs,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+40,near,0,False,True,True,Ci/Ci-N079.jpg,Ci,Cs/Cs-N153.jpg,Cs,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+41,near,0,False,True,True,Ci/Ci-N083.jpg,Ci,Cs/Cs-N155.jpg,Cs,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+42,near,0,False,True,True,Cs/Cs-N022.jpg,Cs,Cu/Cu-N086.jpg,Cu,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+43,near,0,False,True,True,Cs/Cs-N023.jpg,Cs,Cu/Cu-N088.jpg,Cu,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+44,near,0,False,True,True,Cs/Cs-N038.jpg,Cs,Sc/Sc-N256.jpg,Sc,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+45,near,0,False,True,True,Cs/Cs-N039.jpg,Cs,Sc/Sc-N257.jpg,Sc,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+46,near,0,False,True,True,Cs/Cs-N042.jpg,Cs,Sc/Sc-N293.jpg,Sc,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+47,near,0,False,True,True,Cs/Cs-N043.jpg,Cs,Sc/Sc-N315.jpg,Sc,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+48,near,0,False,True,True,Cs/Cs-N113.jpg,Cs,Cu/Cu-N088.jpg,Cu,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+49,near,0,False,True,True,Cs/Cs-N164.jpg,Cs,St/St-N165.jpg,St,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+50,near,0,False,True,True,Cs/Cs-N173.jpg,Cs,Cu/Cu-N086.jpg,Cu,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+51,near,0,False,True,True,Cu/Cu-N021.jpg,Cu,Sc/Sc-N277.jpg,Sc,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+52,near,0,False,True,True,Ns/Ns-N004.jpg,Ns,St/St-N021.jpg,St,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+53,near,0,False,True,True,Ns/Ns-N006.jpg,Ns,St/St-N047.jpg,St,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+54,near,0,False,True,True,Ns/Ns-N009.jpg,Ns,Sc/Sc-N189.jpg,Sc,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+55,near,0,False,True,True,Ns/Ns-N022.jpg,Ns,Sc/Sc-N284.jpg,Sc,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+56,near,0,False,True,True,Ns/Ns-N025.jpg,Ns,Sc/Sc-N310.jpg,Sc,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+57,near,0,False,True,True,Ns/Ns-N026.jpg,Ns,Sc/Sc-N311.jpg,Sc,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+58,near,0,False,True,True,Ns/Ns-N039.jpg,Ns,St/St-N083.jpg,St,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+59,near,0,False,True,True,Ns/Ns-N064.jpg,Ns,St/St-N123.jpg,St,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+60,near,0,False,True,True,Ns/Ns-N067.jpg,Ns,St/St-N129.jpg,St,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+61,near,0,False,True,True,Ns/Ns-N093.jpg,Ns,St/St-N083.jpg,St,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+62,near,0,False,True,True,Ns/Ns-N112.jpg,Ns,St/St-N123.jpg,St,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+63,near,0,False,True,True,Ns/Ns-N175.jpg,Ns,St/St-N185.jpg,St,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+64,near,0,False,True,True,Sc/Sc-N272.jpg,Sc,St/St-N054.jpg,St,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+65,near,2,False,True,True,Ac/Ac-N006.jpg,Ac,As/As-N014.jpg,As,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+66,near,2,False,True,True,Ac/Ac-N058.jpg,Ac,Cc/Cc-N032.jpg,Cc,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+67,near,2,False,True,True,Ac/Ac-N059.jpg,Ac,Cc/Cc-N033.jpg,Cc,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+68,near,2,False,True,True,Ac/Ac-N154.jpg,Ac,Cc/Cc-N046.jpg,Cc,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+69,near,2,False,True,True,Ac/Ac-N171.jpg,Ac,Cc/Cc-N109.jpg,Cc,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+70,near,2,False,True,True,Ac/Ac-N208.jpg,Ac,Ns/Ns-N137.jpg,Ns,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+71,near,2,False,True,True,As/As-N003.jpg,As,Sc/Sc-N145.jpg,Sc,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+72,near,2,False,True,True,As/As-N010.jpg,As,Sc/Sc-N099.jpg,Sc,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+73,near,2,False,True,True,As/As-N028.jpg,As,Ci/Ci-N003.jpg,Ci,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+74,near,2,False,True,True,As/As-N043.jpg,As,Cs/Cs-N114.jpg,Cs,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+75,near,2,False,True,True,As/As-N092.jpg,As,Cs/Cs-N124.jpg,Cs,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+76,near,2,False,True,True,As/As-N093.jpg,As,Cs/Cs-N125.jpg,Cs,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+77,near,2,False,True,True,As/As-N136.jpg,As,Ns/Ns-N100.jpg,Ns,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+78,near,2,False,True,True,As/As-N141.jpg,As,St/St-N171.jpg,St,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+79,near,2,False,True,True,As/As-N148.jpg,As,Cb/Cb-N019.jpg,Cb,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+80,near,2,False,True,True,As/As-N152.jpg,As,Cu/Cu-N008.jpg,Cu,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+81,near,2,False,True,True,Cb/Cb-N202.jpg,Cb,Sc/Sc-N030.jpg,Sc,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+82,near,2,False,True,True,Cb/Cb-N222.jpg,Cb,Cu/Cu-N048.jpg,Cu,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+83,near,2,False,True,True,Cb/Cb-N230.jpg,Cb,Cu/Cu-N058.jpg,Cu,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+84,near,2,False,True,True,Cc/Cc-N027.jpg,Cc,St/St-N125.jpg,St,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+85,near,2,False,True,True,Cc/Cc-N092.jpg,Cc,Ci/Ci-N059.jpg,Ci,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+86,near,2,False,True,True,Cc/Cc-N092.jpg,Cc,Cs/Cs-N136.jpg,Cs,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+87,near,2,False,True,True,Cc/Cc-N176.jpg,Cc,Cs/Cs-N234.jpg,Cs,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+88,near,2,False,True,True,Cc/Cc-N180.jpg,Cc,Cs/Cs-N241.jpg,Cs,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+89,near,2,False,True,True,Ci/Ci-N042.jpg,Ci,Sc/Sc-N030.jpg,Sc,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+90,near,2,False,True,True,Ci/Ci-N059.jpg,Ci,Cs/Cs-N136.jpg,Cs,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+91,near,2,True,True,True,Ci/Ci-N110.jpg,Ci,Ct/Ct-N066.jpg,Ct,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+92,near,2,False,True,True,Cs/Cs-N004.jpg,Cs,Sc/Sc-N023.jpg,Sc,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+93,near,2,False,True,True,Cu/Cu-N004.jpg,Cu,Sc/Sc-N213.jpg,Sc,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+94,near,2,False,True,True,Cu/Cu-N018.jpg,Cu,St/St-N088.jpg,St,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+95,near,2,False,True,True,Ns/Ns-N001.jpg,Ns,St/St-N008.jpg,St,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+96,near,2,False,True,True,Ns/Ns-N003.jpg,Ns,St/St-N011.jpg,St,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+97,near,2,False,True,True,Ns/Ns-N038.jpg,Ns,St/St-N082.jpg,St,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+98,near,2,False,True,True,Ns/Ns-N040.jpg,Ns,St/St-N084.jpg,St,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+99,near,2,False,True,True,Ns/Ns-N056.jpg,Ns,St/St-N114.jpg,St,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+100,near,2,False,True,True,Ns/Ns-N060.jpg,Ns,St/St-N119.jpg,St,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+101,near,2,False,True,True,Ns/Ns-N062.jpg,Ns,St/St-N121.jpg,St,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+102,near,2,False,True,True,Ns/Ns-N063.jpg,Ns,St/St-N122.jpg,St,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+103,near,2,False,True,True,Ns/Ns-N066.jpg,Ns,St/St-N128.jpg,St,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+104,near,2,False,True,True,Ns/Ns-N177.jpg,Ns,St/St-N186.jpg,St,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+105,near,2,False,True,True,Ns/Ns-N206.jpg,Ns,Sc/Sc-N284.jpg,Sc,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+106,near,2,False,True,True,Sc/Sc-N007.jpg,Sc,St/St-N004.jpg,St,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+107,near,2,False,True,True,Sc/Sc-N120.jpg,Sc,St/St-N041.jpg,St,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+108,near,2,False,True,True,Sc/Sc-N142.jpg,Sc,St/St-N045.jpg,St,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+109,near,2,False,True,True,Sc/Sc-N259.jpg,Sc,St/St-N053.jpg,St,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+110,near,4,False,True,True,Ac/Ac-N005.jpg,Ac,Cu/Cu-N180.jpg,Cu,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+111,near,4,False,True,True,Ac/Ac-N023.jpg,Ac,Cu/Cu-N003.jpg,Cu,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+112,near,4,False,True,True,Ac/Ac-N155.jpg,Ac,Cc/Cc-N047.jpg,Cc,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+113,near,4,False,True,True,Ac/Ac-N171.jpg,Ac,Ns/Ns-N090.jpg,Ns,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+114,near,4,False,True,True,Ac/Ac-N183.jpg,Ac,Ns/Ns-N094.jpg,Ns,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+115,near,4,False,True,True,Ac/Ac-N186.jpg,Ac,As/As-N141.jpg,As,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+116,near,4,False,True,True,As/As-N108.jpg,As,Ns/Ns-N087.jpg,Ns,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+117,near,4,False,True,True,As/As-N111.jpg,As,Ci/Ci-N079.jpg,Ci,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+118,near,4,False,True,True,As/As-N111.jpg,As,Cs/Cs-N153.jpg,Cs,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+119,near,4,False,True,True,As/As-N134.jpg,As,Cs/Cs-N175.jpg,Cs,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+120,near,4,False,True,True,As/As-N137.jpg,As,Cc/Cc-N131.jpg,Cc,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+121,near,4,False,True,True,Cc/Cc-N026.jpg,Cc,St/St-N124.jpg,St,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+122,near,4,False,True,True,Cs/Cs-N016.jpg,Cs,Sc/Sc-N079.jpg,Sc,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+123,near,4,False,True,True,Ns/Ns-N011.jpg,Ns,Sc/Sc-N230.jpg,Sc,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+124,near,4,False,True,True,Ns/Ns-N012.jpg,Ns,Sc/Sc-N231.jpg,Sc,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+125,near,4,False,True,True,Ns/Ns-N058.jpg,Ns,St/St-N116.jpg,St,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+126,near,4,False,True,True,Ns/Ns-N059.jpg,Ns,St/St-N118.jpg,St,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+127,near,4,False,True,True,Ns/Ns-N061.jpg,Ns,St/St-N120.jpg,St,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+128,near,4,False,True,True,Sc/Sc-N117.jpg,Sc,St/St-N038.jpg,St,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+129,near,6,False,True,True,Ac/Ac-N186.jpg,Ac,St/St-N171.jpg,St,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+130,near,6,False,True,True,Ac/Ac-N216.jpg,Ac,St/St-N192.jpg,St,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+131,near,6,False,True,True,As/As-N112.jpg,As,Ci/Ci-N083.jpg,Ci,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+132,near,6,False,True,True,As/As-N112.jpg,As,Cs/Cs-N155.jpg,Cs,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+133,near,6,False,True,True,As/As-N139.jpg,As,St/St-N171.jpg,St,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+134,near,6,False,True,True,Cc/Cc-N027.jpg,Cc,Cs/Cs-N094.jpg,Cs,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+135,near,6,False,True,True,Cc/Cc-N109.jpg,Cc,Ns/Ns-N090.jpg,Ns,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+136,near,6,False,True,True,Cc/Cc-N121.jpg,Cc,Cs/Cs-N166.jpg,Cs,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+137,near,6,False,True,True,Cc/Cc-N148.jpg,Cc,St/St-N182.jpg,St,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+138,near,6,True,True,True,Cu/Cu-N177.jpg,Cu,Ns/Ns-N036.jpg,Ns,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+139,near,6,False,True,True,Ns/Ns-N004.jpg,Ns,Sc/Sc-N044.jpg,Sc,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+140,near,6,False,True,True,Ns/Ns-N017.jpg,Ns,Sc/Sc-N005.jpg,Sc,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+141,near,6,False,True,True,Ns/Ns-N057.jpg,Ns,St/St-N115.jpg,St,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+142,near,6,False,True,True,Ns/Ns-N065.jpg,Ns,St/St-N126.jpg,St,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+143,near,6,False,True,True,Sc/Sc-N044.jpg,Sc,St/St-N021.jpg,St,"REVIEW: same scene -> label conflict, exclude both; different scene -> keep"
+144,near,8,False,True,False,Cc/Cc-N020.jpg,Cc,Cs/Cs-N072.jpg,Cs,not grouped at this threshold: same scene or not?
+145,near,8,True,True,False,Cc/Cc-N062.jpg,Cc,Ct/Ct-N066.jpg,Ct,not grouped at this threshold: same scene or not?
+146,near,8,False,True,False,Cs/Cs-N010.jpg,Cs,St/St-N023.jpg,St,not grouped at this threshold: same scene or not?
+147,near,8,False,True,False,Cs/Cs-N094.jpg,Cs,St/St-N125.jpg,St,not grouped at this threshold: same scene or not?
+148,near,8,False,True,False,Ct/Ct-N049.jpg,Ct,Sc/Sc-N318.jpg,Sc,not grouped at this threshold: same scene or not?
+149,near,8,True,True,False,Ct/Ct-N095.jpg,Ct,Sc/Sc-N318.jpg,Sc,not grouped at this threshold: same scene or not?
+150,near,8,False,True,False,Sc/Sc-N013.jpg,Sc,St/St-N012.jpg,St,not grouped at this threshold: same scene or not?
+151,near,8,False,True,False,Sc/Sc-N141.jpg,Sc,St/St-N044.jpg,St,not grouped at this threshold: same scene or not?
+152,near,8,False,True,False,Sc/Sc-N143.jpg,Sc,St/St-N046.jpg,St,not grouped at this threshold: same scene or not?
+153,near,10,True,True,False,Ac/Ac-N002.jpg,Ac,Cc/Cc-N244.jpg,Cc,not grouped at this threshold: same scene or not?
+154,near,10,False,True,False,Ac/Ac-N017.jpg,Ac,Cs/Cs-N030.jpg,Cs,not grouped at this threshold: same scene or not?
+155,near,10,False,True,False,As/As-N068.jpg,As,Cc/Cc-N083.jpg,Cc,not grouped at this threshold: same scene or not?
+156,near,10,True,True,False,Cb/Cb-N078.jpg,Cb,St/St-N060.jpg,St,not grouped at this threshold: same scene or not?
+157,near,10,True,True,False,Cb/Cb-N116.jpg,Cb,Ci/Ci-N040.jpg,Ci,not grouped at this threshold: same scene or not?
+158,near,10,False,True,False,Cc/Cc-N062.jpg,Cc,Ci/Ci-N110.jpg,Ci,not grouped at this threshold: same scene or not?
+159,near,10,True,True,False,Cc/Cc-N075.jpg,Cc,Cs/Cs-N200.jpg,Cs,not grouped at this threshold: same scene or not?
+160,near,10,True,True,False,Cc/Cc-N083.jpg,Cc,Ns/Ns-N266.jpg,Ns,not grouped at this threshold: same scene or not?
+161,near,10,False,True,False,Cc/Cc-N087.jpg,Cc,Ct/Ct-N054.jpg,Ct,not grouped at this threshold: same scene or not?
+162,near,10,True,True,False,Cc/Cc-N087.jpg,Cc,Ct/Ct-N081.jpg,Ct,not grouped at this threshold: same scene or not?
+163,near,10,False,True,False,Cc/Cc-N177.jpg,Cc,Cs/Cs-N236.jpg,Cs,not grouped at this threshold: same scene or not?
+164,near,10,False,True,False,Cc/Cc-N245.jpg,Cc,Cs/Cs-N044.jpg,Cs,not grouped at this threshold: same scene or not?
+165,near,10,False,True,False,Cs/Cs-N038.jpg,Cs,Sc/Sc-N034.jpg,Sc,not grouped at this threshold: same scene or not?
+166,near,10,True,True,False,Ct/Ct-N066.jpg,Ct,Sc/Sc-N179.jpg,Sc,not grouped at this threshold: same scene or not?
+167,near,10,True,True,False,Ct/Ct-N101.jpg,Ct,Ns/Ns-N047.jpg,Ns,not grouped at this threshold: same scene or not?
+168,near,10,False,True,False,Cu/Cu-N028.jpg,Cu,St/St-N152.jpg,St,not grouped at this threshold: same scene or not?
+169,near,10,False,True,False,Sc/Sc-N119.jpg,Sc,St/St-N039.jpg,St,not grouped at this threshold: same scene or not?
+170,exact_file,0,False,False,True,As/As-N082.jpg,As,As/As-N085.jpg,As,"exact copy: keep one, exclude the other"
+171,exact_file,0,False,False,True,Cb/Cb-N035.jpg,Cb,Cb/Cb-N120.jpg,Cb,"exact copy: keep one, exclude the other"
+172,exact_file,0,False,False,True,Cb/Cb-N073.jpg,Cb,Cb/Cb-N240.jpg,Cb,"exact copy: keep one, exclude the other"
+173,exact_file,0,False,False,True,Cb/Cb-N084.jpg,Cb,Cb/Cb-N228.jpg,Cb,"exact copy: keep one, exclude the other"
+174,exact_file,0,False,False,True,Cb/Cb-N151.jpg,Cb,Cb/Cb-N164.jpg,Cb,"exact copy: keep one, exclude the other"
+175,exact_file,0,False,False,True,Cb/Cb-N158.jpg,Cb,Cb/Cb-N186.jpg,Cb,"exact copy: keep one, exclude the other"
+176,exact_file,0,False,False,True,Cb/Cb-N217.jpg,Cb,Cb/Cb-N225.jpg,Cb,"exact copy: keep one, exclude the other"
+177,exact_file,0,False,False,True,Cc/Cc-N250.jpg,Cc,Cc/Cc-N251.jpg,Cc,"exact copy: keep one, exclude the other"
+178,exact_file,0,False,False,True,Cc/Cc-N261.jpg,Cc,Cc/Cc-N262.jpg,Cc,"exact copy: keep one, exclude the other"
+179,exact_file,0,False,False,True,Cu/Cu-N019.jpg,Cu,Cu/Cu-N037.jpg,Cu,"exact copy: keep one, exclude the other"
+180,exact_file,0,False,False,True,Cu/Cu-N029.jpg,Cu,Cu/Cu-N039.jpg,Cu,"exact copy: keep one, exclude the other"
+181,exact_file,0,False,False,True,Cu/Cu-N031.jpg,Cu,Cu/Cu-N171.jpg,Cu,"exact copy: keep one, exclude the other"
+182,exact_file,0,False,False,True,Cu/Cu-N038.jpg,Cu,Cu/Cu-N178.jpg,Cu,"exact copy: keep one, exclude the other"
+183,exact_file,0,False,False,True,Cu/Cu-N050.jpg,Cu,Cu/Cu-N176.jpg,Cu,"exact copy: keep one, exclude the other"
+184,near,0,False,False,True,As/As-N018.jpg,As,As/As-N078.jpg,As,grouped in one partition: keep both
+185,near,0,False,False,True,Cs/Cs-N022.jpg,Cs,Cs/Cs-N173.jpg,Cs,grouped in one partition: keep both
+186,near,0,False,False,True,Cs/Cs-N023.jpg,Cs,Cs/Cs-N113.jpg,Cs,grouped in one partition: keep both
+187,near,0,False,False,True,Cs/Cs-N235.jpg,Cs,Cs/Cs-N266.jpg,Cs,grouped in one partition: keep both
+188,near,0,False,False,True,Cs/Cs-N258.jpg,Cs,Cs/Cs-N259.jpg,Cs,grouped in one partition: keep both
+189,near,0,False,False,True,Ct/Ct-N070.jpg,Ct,Ct/Ct-N071.jpg,Ct,grouped in one partition: keep both
+190,near,0,False,False,True,Ct/Ct-N072.jpg,Ct,Ct/Ct-N073.jpg,Ct,grouped in one partition: keep both
+191,near,0,False,False,True,Ct/Ct-N086.jpg,Ct,Ct/Ct-N087.jpg,Ct,grouped in one partition: keep both
+192,near,0,False,False,True,Ns/Ns-N039.jpg,Ns,Ns/Ns-N093.jpg,Ns,grouped in one partition: keep both
+193,near,0,False,False,True,Ns/Ns-N064.jpg,Ns,Ns/Ns-N112.jpg,Ns,grouped in one partition: keep both
+194,near,0,False,False,True,Ns/Ns-N123.jpg,Ns,Ns/Ns-N265.jpg,Ns,grouped in one partition: keep both
+195,near,0,False,False,True,Ns/Ns-N203.jpg,Ns,Ns/Ns-N267.jpg,Ns,grouped in one partition: keep both
+196,near,0,False,False,True,Ns/Ns-N254.jpg,Ns,Ns/Ns-N262.jpg,Ns,grouped in one partition: keep both
+197,near,2,False,False,True,Cc/Cc-N048.jpg,Cc,Cc/Cc-N200.jpg,Cc,grouped in one partition: keep both
+198,near,2,False,False,True,Cc/Cc-N190.jpg,Cc,Cc/Cc-N253.jpg,Cc,grouped in one partition: keep both
+199,near,2,False,False,True,Cc/Cc-N201.jpg,Cc,Cc/Cc-N218.jpg,Cc,grouped in one partition: keep both
+200,near,2,False,False,True,Ci/Ci-N009.jpg,Ci,Ci/Ci-N043.jpg,Ci,grouped in one partition: keep both
+201,near,2,False,False,True,Cs/Cs-N087.jpg,Cs,Cs/Cs-N114.jpg,Cs,grouped in one partition: keep both
+202,near,2,False,False,True,Cs/Cs-N089.jpg,Cs,Cs/Cs-N171.jpg,Cs,grouped in one partition: keep both
+203,near,2,False,False,True,Cs/Cs-N090.jpg,Cs,Cs/Cs-N109.jpg,Cs,grouped in one partition: keep both
+204,near,2,False,False,True,Ns/Ns-N013.jpg,Ns,Ns/Ns-N072.jpg,Ns,grouped in one partition: keep both
+205,near,2,False,False,True,Ns/Ns-N022.jpg,Ns,Ns/Ns-N206.jpg,Ns,grouped in one partition: keep both
+206,near,2,False,False,True,Ns/Ns-N029.jpg,Ns,Ns/Ns-N097.jpg,Ns,grouped in one partition: keep both
+207,near,2,False,False,True,Ns/Ns-N203.jpg,Ns,Ns/Ns-N227.jpg,Ns,grouped in one partition: keep both
+208,near,2,False,False,True,Ns/Ns-N227.jpg,Ns,Ns/Ns-N267.jpg,Ns,grouped in one partition: keep both
+209,near,4,False,False,True,As/As-N139.jpg,As,As/As-N141.jpg,As,grouped in one partition: keep both
+210,near,4,False,False,True,Cs/Cs-N011.jpg,Cs,Cs/Cs-N111.jpg,Cs,grouped in one partition: keep both
+211,near,4,False,False,True,Ct/Ct-N027.jpg,Ct,Ct/Ct-N183.jpg,Ct,grouped in one partition: keep both
+212,near,4,False,False,True,Ns/Ns-N021.jpg,Ns,Ns/Ns-N070.jpg,Ns,grouped in one partition: keep both
+213,near,4,False,False,True,Sc/Sc-N246.jpg,Sc,Sc/Sc-N247.jpg,Sc,grouped in one partition: keep both
+214,near,6,False,False,True,Cs/Cs-N132.jpg,Cs,Cs/Cs-N256.jpg,Cs,grouped in one partition: keep both
+215,near,6,False,False,True,St/St-N094.jpg,St,St/St-N096.jpg,St,grouped in one partition: keep both
+216,near,8,False,False,False,Ac/Ac-N008.jpg,Ac,Ac/Ac-N032.jpg,Ac,not grouped at this threshold: same scene or not?
+217,near,8,False,False,False,Ac/Ac-N027.jpg,Ac,Ac/Ac-N028.jpg,Ac,not grouped at this threshold: same scene or not?
+218,near,8,False,False,False,Cc/Cc-N054.jpg,Cc,Cc/Cc-N187.jpg,Cc,not grouped at this threshold: same scene or not?
+219,near,8,True,False,False,Ct/Ct-N027.jpg,Ct,Ct/Ct-N157.jpg,Ct,not grouped at this threshold: same scene or not?
+220,near,8,True,False,False,Ct/Ct-N030.jpg,Ct,Ct/Ct-N175.jpg,Ct,not grouped at this threshold: same scene or not?
+221,near,8,True,False,False,Ct/Ct-N157.jpg,Ct,Ct/Ct-N183.jpg,Ct,not grouped at this threshold: same scene or not?
+222,near,10,True,False,False,Cb/Cb-N044.jpg,Cb,Cb/Cb-N137.jpg,Cb,not grouped at this threshold: same scene or not?
+223,near,10,True,False,False,Ct/Ct-N040.jpg,Ct,Ct/Ct-N057.jpg,Ct,not grouped at this threshold: same scene or not?
+224,near,10,False,False,False,Ct/Ct-N040.jpg,Ct,Ct/Ct-N101.jpg,Ct,not grouped at this threshold: same scene or not?
+225,near,10,True,False,False,Ct/Ct-N042.jpg,Ct,Ct/Ct-N067.jpg,Ct,not grouped at this threshold: same scene or not?
+226,near,10,True,False,False,Ct/Ct-N049.jpg,Ct,Ct/Ct-N095.jpg,Ct,not grouped at this threshold: same scene or not?
+227,near,10,True,False,False,Ct/Ct-N100.jpg,Ct,Ct/Ct-N103.jpg,Ct,not grouped at this threshold: same scene or not?
+228,near,10,False,False,False,Sc/Sc-N034.jpg,Sc,Sc/Sc-N256.jpg,Sc,not grouped at this threshold: same scene or not?
