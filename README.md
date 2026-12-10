@@ -4,7 +4,7 @@ Classify ground-based sky images (CCSN dataset, 11 cloud types) with a pretraine
 **hybrid** where a Genetic Algorithm searches the training configuration. Compared against random search
 with the same evaluation budget, 3 seeds, identical splits.
 
-**Status: starter skeleton.** `src/train.py` has NOT been run end to end yet (needs torch + data): P2 must test it first.
+**Status: P1 data preparation complete; model training pending.** `src/train.py` has NOT been run end to end yet (needs torch + data): P2 must test it first.
 
 ## Dataset
 
@@ -18,6 +18,8 @@ with the same evaluation budget, 3 seeds, identical splits.
 - All images were readable.
 - Store images in data/images/<class_name>/.
 - Never commit raw dataset images or image-based review sheets until redistribution terms are verified.
+- Access: download the linked Kaggle dataset and follow the provider's sign-in and download terms, if prompted. The exact dataset-specific license and original Dataverse redistribution terms have not yet been verified; this repository provides links and derived inspection metadata, not the original images. Verify the dataset-specific terms before redistribution.
+- Extract the `CCSN_v2` class folders directly into `data/images/` (for example, `data/images/Ac/Ac-N001.jpg`); do not nest `CCSN_v2` inside `data/images/`.
 
 ### Data cleaning and leakage control
 
@@ -47,9 +49,30 @@ with the same evaluation budget, 3 seeds, identical splits.
 - Random seed: 42.
 - Maximum class-share deviation: 0.89 percentage points.
 - All split validation checks passed in Colab. Hash-based screening cannot guarantee detection of every related image (e.g. crops, rotations, or site-level correlations).
-- Fresh-clone reproduction of the final split is to be verified before integration.
+- Independent reproduction from the downloaded P1 branch ZIP and original image archive passed (see below). A live Git fresh-clone check and independent teammate review remain integration steps.
 - All methods must use the same committed split.
 - Do not regenerate the committed split.
+
+### Class distribution
+
+Counts below are from `results/data_inspection/summary.json` and `results/split_report.json`.
+
+| Code | Class | Original | Excluded | Train | Val | Test | Retained |
+|---|---|---:|---:|---:|---:|---:|---:|
+| Ac | Altocumulus | 221 | 20 | 140 | 30 | 31 | 201 |
+| As | Altostratus | 188 | 27 | 113 | 24 | 24 | 161 |
+| Cb | Cumulonimbus | 242 | 21 | 155 | 33 | 33 | 221 |
+| Cc | Cirrocumulus | 268 | 29 | 168 | 35 | 36 | 239 |
+| Ci | Cirrus | 139 | 12 | 89 | 19 | 19 | 127 |
+| Cs | Cirrostratus | 287 | 35 | 177 | 37 | 38 | 252 |
+| Ct | Contrail | 200 | 1 | 138 | 28 | 33 | 199 |
+| Cu | Cumulus | 182 | 26 | 109 | 24 | 23 | 156 |
+| Ns | Nimbostratus | 274 | 36 | 167 | 36 | 35 | 238 |
+| Sc | Stratocumulus | 340 | 29 | 218 | 47 | 46 | 311 |
+| St | Stratus | 202 | 43 | 111 | 25 | 23 | 159 |
+| **Total** | | **2543** | **279** | **1585** | **338** | **341** | **2264** |
+
+The smallest class (Ci) has 19 validation and 19 test images. Class-level metrics may therefore have substantial uncertainty. Repeated rooftops or other site features may introduce site-level correlations, and exclusions based on visual label conflicts can change the class distribution.
 
 ### Reproducibility
 
@@ -66,6 +89,13 @@ Environment:
 - NumPy: 2.4.6
 - Pillow: 13.0.0
 - scikit-learn: 1.6.1
+
+Independent reproduction check (downloaded P1 branch ZIP, not a live Git clone):
+- Dataset fingerprint matched; all validation checks passed.
+- Reproduced `splits.json` was byte-for-byte identical. SHA-256: `738f476878fd489ac1871810880770c386851e94242887eea16c95c2b2fb8ac7`.
+- Reproduced split report matched except for the recorded environment versions.
+- Verification environment: Python 3.13.5, NumPy 2.3.5, Pillow 12.3.0, scikit-learn 1.8.0, matplotlib 3.10.8.
+- Run reproduction only in a separate copy of the repository: `--out` changes the split output path but the script still writes `results/split_report.json`.
 
 Evidence:
 - data/excluded_images.csv
