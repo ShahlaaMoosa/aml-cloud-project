@@ -1,0 +1,15 @@
+# Python virtual environment
+.venv/
+
+# VS Code local settings
+.vscode/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Test output images
+test_outputs/
+
+# Python test cache
+.pytest_cache/
