@@ -38,8 +38,8 @@ def load_results():
     return results
 
 
+
 def create_summary(results):
-    """Extract aggregate metrics into a comparison table."""
     rows = []
 
     metrics = [
@@ -52,16 +52,36 @@ def create_summary(results):
     ]
 
     for model_name, data in results.items():
+        runs = data.get("runs", [])
         row = {"Model": model_name}
 
         for metric in metrics:
-            values = data["aggregate"][metric]
-            row[f"{metric}_mean"] = values["mean"]
-            row[f"{metric}_std"] = values["std"]
+            values = []
+
+            for run in runs:
+                if metric in ("macro_precision", "macro_recall"):
+                    value = run.get("metrics", {}).get(metric)
+                else:
+                    value = run.get(metric)
+
+                    if value is None:
+                        value = run.get("metrics", {}).get(metric)
+
+                if value is not None:
+                    values.append(float(value))
+
+            if not values:
+                raise ValueError(
+                    f"Missing metric '{metric}' for {model_name}"
+                )
+
+            row[f"{metric}_mean"] = float(np.mean(values))
+            row[f"{metric}_std"] = float(np.std(values))
 
         rows.append(row)
 
     return rows
+
 
 
 def save_csv(rows):
