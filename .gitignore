@@ -1,15 +1,31 @@
 # Python virtual environment
 .venv/
+venv/
 
-# VS Code local settings
+# VS Code and editor settings
 .vscode/
+.idea/
+
+# Dataset files
+data/images/
+archive.zip
 
 # Python cache files
 __pycache__/
 *.py[cod]
 
-# Test output images
+# Test output images and cache
 test_outputs/
-
-# Python test cache
 .pytest_cache/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Credentials and environment variables
+.env
+kaggle.json
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini

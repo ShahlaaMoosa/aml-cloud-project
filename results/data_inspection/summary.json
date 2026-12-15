@@ -1,0 +1,445 @@
+{
+  "dataset": {
+    "data_dir": "data/images",
+    "fingerprint_sha256": "eb59d63375786db01805aec3143024ccc634c582be90db76cf5f120253e21812",
+    "fingerprint_note": "sha256 over sorted 'path<TAB>md5' lines of all image files",
+    "classes": [
+      "Ac",
+      "As",
+      "Cb",
+      "Cc",
+      "Ci",
+      "Cs",
+      "Ct",
+      "Cu",
+      "Ns",
+      "Sc",
+      "St"
+    ],
+    "class_names": {
+      "Ac": "Altocumulus",
+      "As": "Altostratus",
+      "Cb": "Cumulonimbus",
+      "Cc": "Cirrocumulus",
+      "Ci": "Cirrus",
+      "Cs": "Cirrostratus",
+      "Ct": "Contrail",
+      "Cu": "Cumulus",
+      "Ns": "Nimbostratus",
+      "Sc": "Stratocumulus",
+      "St": "Stratus"
+    }
+  },
+  "1_integrity": {
+    "image_files": 2543,
+    "readable": 2543,
+    "unreadable": [],
+    "decoder_warnings": [],
+    "ignored_by_split": []
+  },
+  "2_properties": {
+    "sizes": {
+      "400x400": 2332,
+      "256x256": 211
+    },
+    "formats": {
+      "JPEG": 2543
+    },
+    "modes": {
+      "RGB": 2543
+    },
+    "file_kb": {
+      "min": 5.19,
+      "q1": 21.865,
+      "median": 43.38,
+      "q3": 51.69,
+      "max": 121.21
+    },
+    "images_without_colour": 12
+  },
+  "3_class_distribution": {
+    "counts": {
+      "Ac": 221,
+      "As": 188,
+      "Cb": 242,
+      "Cc": 268,
+      "Ci": 139,
+      "Cs": 287,
+      "Ct": 200,
+      "Cu": 182,
+      "Ns": 274,
+      "Sc": 340,
+      "St": 202
+    },
+    "percent": {
+      "Ac": 8.69,
+      "As": 7.39,
+      "Cb": 9.52,
+      "Cc": 10.54,
+      "Ci": 5.47,
+      "Cs": 11.29,
+      "Ct": 7.86,
+      "Cu": 7.16,
+      "Ns": 10.77,
+      "Sc": 13.37,
+      "St": 7.94
+    },
+    "largest": "Sc",
+    "smallest": "Ci",
+    "imbalance_ratio_largest_to_smallest": 2.446,
+    "normalised_entropy": 0.9883,
+    "approx_images_per_class_in_val_and_in_test": {
+      "Ac": 33,
+      "As": 28,
+      "Cb": 36,
+      "Cc": 40,
+      "Ci": 21,
+      "Cs": 43,
+      "Ct": 30,
+      "Cu": 27,
+      "Ns": 41,
+      "Sc": 51,
+      "St": 30
+    }
+  },
+  "4_quality": {
+    "overall": {
+      "brightness": {
+        "min": 9.229,
+        "q1": 109.534,
+        "median": 132.643,
+        "q3": 155.064,
+        "max": 237.345
+      },
+      "contrast": {
+        "min": 7.882,
+        "q1": 35.641,
+        "median": 46.662,
+        "q3": 56.864,
+        "max": 99.801
+      },
+      "sharpness": {
+        "min": 1.644,
+        "q1": 33.644,
+        "median": 72.426,
+        "q3": 153.549,
+        "max": 4091.612
+      },
+      "clipped_pct": {
+        "min": 0.0,
+        "q1": 0.0,
+        "median": 0.009,
+        "q3": 0.859,
+        "max": 63.026
+      },
+      "colour_diff": {
+        "min": 0.0,
+        "q1": 13.799,
+        "median": 21.893,
+        "q3": 36.816,
+        "max": 153.731
+      }
+    },
+    "by_class": {
+      "Ac": {
+        "brightness": {
+          "min": 41.925,
+          "q1": 111.334,
+          "median": 131.865,
+          "q3": 155.206,
+          "max": 237.345
+        },
+        "contrast": {
+          "min": 10.689,
+          "q1": 34.193,
+          "median": 44.005,
+          "q3": 54.026,
+          "max": 81.601
+        },
+        "sharpness": {
+          "min": 3.794,
+          "q1": 39.734,
+          "median": 89.517,
+          "q3": 189.183,
+          "max": 1248.887
+        }
+      },
+      "As": {
+        "brightness": {
+          "min": 30.331,
+          "q1": 88.403,
+          "median": 122.53,
+          "q3": 145.216,
+          "max": 225.548
+        },
+        "contrast": {
+          "min": 8.803,
+          "q1": 34.837,
+          "median": 44.792,
+          "q3": 52.322,
+          "max": 76.101
+        },
+        "sharpness": {
+          "min": 1.644,
+          "q1": 20.106,
+          "median": 48.007,
+          "q3": 94.813,
+          "max": 694.585
+        }
+      },
+      "Cb": {
+        "brightness": {
+          "min": 9.229,
+          "q1": 91.649,
+          "median": 112.152,
+          "q3": 129.358,
+          "max": 186.911
+        },
+        "contrast": {
+          "min": 19.566,
+          "q1": 42.376,
+          "median": 50.986,
+          "q3": 58.671,
+          "max": 86.101
+        },
+        "sharpness": {
+          "min": 6.684,
+          "q1": 30.919,
+          "median": 48.5,
+          "q3": 73.594,
+          "max": 444.373
+        }
+      },
+      "Cc": {
+        "brightness": {
+          "min": 69.163,
+          "q1": 127.872,
+          "median": 142.273,
+          "q3": 163.063,
+          "max": 214.477
+        },
+        "contrast": {
+          "min": 8.714,
+          "q1": 30.341,
+          "median": 39.405,
+          "q3": 49.969,
+          "max": 81.039
+        },
+        "sharpness": {
+          "min": 3.699,
+          "q1": 66.463,
+          "median": 146.981,
+          "q3": 343.104,
+          "max": 3600.243
+        }
+      },
+      "Ci": {
+        "brightness": {
+          "min": 56.775,
+          "q1": 113.308,
+          "median": 129.123,
+          "q3": 145.687,
+          "max": 197.417
+        },
+        "contrast": {
+          "min": 8.926,
+          "q1": 30.771,
+          "median": 41.511,
+          "q3": 49.533,
+          "max": 80.162
+        },
+        "sharpness": {
+          "min": 2.386,
+          "q1": 21.874,
+          "median": 50.61,
+          "q3": 98.699,
+          "max": 678.634
+        }
+      },
+      "Cs": {
+        "brightness": {
+          "min": 51.959,
+          "q1": 120.26,
+          "median": 142.883,
+          "q3": 163.2,
+          "max": 225.682
+        },
+        "contrast": {
+          "min": 8.611,
+          "q1": 34.777,
+          "median": 48.071,
+          "q3": 58.363,
+          "max": 98.085
+        },
+        "sharpness": {
+          "min": 2.23,
+          "q1": 36.557,
+          "median": 90.543,
+          "q3": 225.588,
+          "max": 4091.612
+        }
+      },
+      "Ct": {
+        "brightness": {
+          "min": 27.186,
+          "q1": 103.273,
+          "median": 127.34,
+          "q3": 139.606,
+          "max": 194.27
+        },
+        "contrast": {
+          "min": 8.967,
+          "q1": 23.382,
+          "median": 33.873,
+          "q3": 41.642,
+          "max": 70.415
+        },
+        "sharpness": {
+          "min": 2.298,
+          "q1": 25.691,
+          "median": 83.626,
+          "q3": 165.792,
+          "max": 1546.179
+        }
+      },
+      "Cu": {
+        "brightness": {
+          "min": 51.424,
+          "q1": 107.858,
+          "median": 123.31,
+          "q3": 145.396,
+          "max": 231.266
+        },
+        "contrast": {
+          "min": 20.525,
+          "q1": 37.499,
+          "median": 47.511,
+          "q3": 55.853,
+          "max": 81.274
+        },
+        "sharpness": {
+          "min": 6.543,
+          "q1": 37.357,
+          "median": 65.355,
+          "q3": 119.317,
+          "max": 881.656
+        }
+      },
+      "Ns": {
+        "brightness": {
+          "min": 43.465,
+          "q1": 109.162,
+          "median": 132.914,
+          "q3": 156.918,
+          "max": 230.854
+        },
+        "contrast": {
+          "min": 13.949,
+          "q1": 41.202,
+          "median": 50.262,
+          "q3": 58.715,
+          "max": 86.105
+        },
+        "sharpness": {
+          "min": 2.165,
+          "q1": 42.131,
+          "median": 99.593,
+          "q3": 198.331,
+          "max": 3094.518
+        }
+      },
+      "Sc": {
+        "brightness": {
+          "min": 31.276,
+          "q1": 101.26,
+          "median": 138.791,
+          "q3": 164.829,
+          "max": 209.88
+        },
+        "contrast": {
+          "min": 7.882,
+          "q1": 43.218,
+          "median": 53.993,
+          "q3": 67.303,
+          "max": 99.801
+        },
+        "sharpness": {
+          "min": 7.677,
+          "q1": 30.401,
+          "median": 58.197,
+          "q3": 114.856,
+          "max": 801.239
+        }
+      },
+      "St": {
+        "brightness": {
+          "min": 45.109,
+          "q1": 121.408,
+          "median": 145.883,
+          "q3": 167.457,
+          "max": 223.672
+        },
+        "contrast": {
+          "min": 16.953,
+          "q1": 41.107,
+          "median": 52.527,
+          "q3": 65.645,
+          "max": 88.735
+        },
+        "sharpness": {
+          "min": 2.159,
+          "q1": 40.378,
+          "median": 79.74,
+          "q3": 148.992,
+          "max": 721.555
+        }
+      }
+    }
+  },
+  "5_review_flags": {
+    "flagged_images": 227,
+    "by_reason": {
+      "brightness_high": 1,
+      "brightness_low": 4,
+      "clipped": 3,
+      "no_colour": 12,
+      "sharpness_high": 1,
+      "unusual_size": 211
+    },
+    "review_sheets": [
+      "review_sheet_01.jpg",
+      "review_sheet_02.jpg",
+      "review_sheet_03.jpg",
+      "review_sheet_04.jpg",
+      "review_sheet_05.jpg",
+      "review_sheet_06.jpg",
+      "review_sheet_07.jpg",
+      "review_sheet_08.jpg"
+    ]
+  },
+  "settings": {
+    "image_exts": [
+      ".jpeg",
+      ".jpg",
+      ".png"
+    ],
+    "metric_size": [
+      256,
+      256
+    ],
+    "robust_z_cutoff": 3.5,
+    "min_group_for_outliers": 5,
+    "min_contrast": 5.0,
+    "max_clipped_pct": 30.0,
+    "min_colour_diff": 1.0,
+    "sample_seed": 0,
+    "samples_per_class": 6
+  },
+  "environment": {
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "pillow": "13.0.0",
+    "matplotlib": "3.10.0",
+    "script_sha256": "6151dfb32dd064280e334dc84d11c7970153c67cf54b62787ce6f4adb54c8cc6"
+  }
+}

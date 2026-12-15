@@ -1,0 +1,170 @@
+pair_id,kind,phash_dist,path_a,path_b,class_a,class_b,decision
+1,exact_file,0,Ac/Ac-N186.jpg,As/As-N139.jpg,Ac,As,exclude both: visually matching scene with conflicting labels
+2,exact_file,0,Ac/Ac-N202.jpg,As/As-N175.jpg,Ac,As,exclude both: visually matching scene with conflicting labels
+3,exact_file,0,Cc/Cc-N179.jpg,Cs/Cs-N244.jpg,Cc,Cs,exclude both: visually matching scene with conflicting labels
+4,near,0,Ac/Ac-N013.jpg,Cc/Cc-N029.jpg,Ac,Cc,exclude both: visually matching scene with conflicting labels
+5,near,0,Ac/Ac-N156.jpg,Cc/Cc-N052.jpg,Ac,Cc,exclude both: visually matching scene with conflicting labels
+6,near,0,Ac/Ac-N181.jpg,Sc/Sc-N071.jpg,Ac,Sc,exclude both: visually matching scene with conflicting labels
+7,near,0,Ac/Ac-N182.jpg,As/As-N150.jpg,Ac,As,exclude both: visually matching scene with conflicting labels
+8,near,0,Ac/Ac-N192.jpg,Cc/Cc-N133.jpg,Ac,Cc,exclude both: visually matching scene with conflicting labels
+9,near,0,Ac/Ac-N206.jpg,Cc/Cc-N144.jpg,Ac,Cc,exclude both: visually matching scene with conflicting labels
+10,near,0,As/As-N019.jpg,Cb/Cb-N212.jpg,As,Cb,exclude both: visually matching scene with conflicting labels
+11,near,0,As/As-N032.jpg,Cb/Cb-N082.jpg,As,Cb,exclude both: visually matching scene with conflicting labels
+12,near,0,As/As-N043.jpg,Cs/Cs-N087.jpg,As,Cs,exclude both: visually matching scene with conflicting labels
+13,near,0,As/As-N075.jpg,St/St-N113.jpg,As,St,exclude both: visually matching scene with conflicting labels
+14,near,0,As/As-N110.jpg,Ci/Ci-N074.jpg,As,Ci,exclude both: visually matching scene with conflicting labels
+15,near,0,As/As-N145.jpg,St/St-N172.jpg,As,St,exclude both: visually matching scene with conflicting labels
+16,near,0,As/As-N149.jpg,Cu/Cu-N182.jpg,As,Cu,exclude both: visually matching scene with conflicting labels
+17,near,0,As/As-N159.jpg,Cb/Cb-N007.jpg,As,Cb,exclude both: visually matching scene with conflicting labels
+18,near,0,Cb/Cb-N064.jpg,Cu/Cu-N049.jpg,Cb,Cu,exclude both: visually matching scene with conflicting labels
+19,near,0,Cb/Cb-N068.jpg,Cu/Cu-N173.jpg,Cb,Cu,exclude both: visually matching scene with conflicting labels
+20,near,0,Cb/Cb-N113.jpg,Cu/Cu-N063.jpg,Cb,Cu,exclude both: visually matching scene with conflicting labels
+21,near,0,Cb/Cb-N143.jpg,Cu/Cu-N023.jpg,Cb,Cu,exclude both: visually matching scene with conflicting labels
+22,near,0,Cb/Cb-N145.jpg,Cu/Cu-N017.jpg,Cb,Cu,exclude both: visually matching scene with conflicting labels
+23,near,0,Cb/Cb-N202.jpg,Ci/Ci-N042.jpg,Cb,Ci,exclude both: visually matching scene with conflicting labels
+24,near,0,Cb/Cb-N213.jpg,Cu/Cu-N026.jpg,Cb,Cu,exclude both: visually matching scene with conflicting labels
+25,near,0,Cb/Cb-N214.jpg,Cu/Cu-N007.jpg,Cb,Cu,exclude both: visually matching scene with conflicting labels
+26,near,0,Cb/Cb-N219.jpg,Cu/Cu-N036.jpg,Cb,Cu,exclude both: visually matching scene with conflicting labels
+27,near,0,Cc/Cc-N012.jpg,Cs/Cs-N049.jpg,Cc,Cs,exclude both: visually matching scene with conflicting labels
+28,near,0,Cc/Cc-N023.jpg,Cs/Cs-N081.jpg,Cc,Cs,exclude both: visually matching scene with conflicting labels
+29,near,0,Cc/Cc-N122.jpg,Cs/Cs-N167.jpg,Cc,Cs,exclude both: visually matching scene with conflicting labels
+30,near,0,Cc/Cc-N132.jpg,Ns/Ns-N111.jpg,Cc,Ns,exclude both: visually matching scene with conflicting labels
+31,near,0,Cc/Cc-N165.jpg,Cs/Cs-N215.jpg,Cc,Cs,exclude both: visually matching scene with conflicting labels
+32,near,0,Cc/Cc-N174.jpg,Cs/Cs-N228.jpg,Cc,Cs,exclude both: visually matching scene with conflicting labels
+33,near,0,Cc/Cc-N189.jpg,Cs/Cs-N242.jpg,Cc,Cs,exclude both: visually matching scene with conflicting labels
+34,near,0,Ci/Ci-N005.jpg,Cu/Cu-N060.jpg,Ci,Cu,exclude both: visually matching scene with conflicting labels
+35,near,0,Ci/Ci-N013.jpg,Cu/Cu-N164.jpg,Ci,Cu,exclude both: visually matching scene with conflicting labels
+36,near,0,Ci/Ci-N024.jpg,Ct/Ct-N128.jpg,Ci,Ct,exclude both: visually matching scene with conflicting labels
+37,near,0,Ci/Ci-N033.jpg,St/St-N157.jpg,Ci,St,exclude both: visually matching scene with conflicting labels
+38,near,0,Ci/Ci-N035.jpg,St/St-N159.jpg,Ci,St,exclude both: visually matching scene with conflicting labels
+39,near,0,Ci/Ci-N062.jpg,Cs/Cs-N150.jpg,Ci,Cs,exclude both: visually matching scene with conflicting labels
+40,near,0,Ci/Ci-N079.jpg,Cs/Cs-N153.jpg,Ci,Cs,exclude both: visually matching scene with conflicting labels
+41,near,0,Ci/Ci-N083.jpg,Cs/Cs-N155.jpg,Ci,Cs,exclude both: visually matching scene with conflicting labels
+42,near,0,Cs/Cs-N022.jpg,Cu/Cu-N086.jpg,Cs,Cu,exclude both: visually matching scene with conflicting labels
+43,near,0,Cs/Cs-N023.jpg,Cu/Cu-N088.jpg,Cs,Cu,exclude both: visually matching scene with conflicting labels
+44,near,0,Cs/Cs-N038.jpg,Sc/Sc-N256.jpg,Cs,Sc,exclude both: visually matching scene with conflicting labels
+45,near,0,Cs/Cs-N039.jpg,Sc/Sc-N257.jpg,Cs,Sc,exclude both: visually matching scene with conflicting labels
+46,near,0,Cs/Cs-N042.jpg,Sc/Sc-N293.jpg,Cs,Sc,exclude both: visually matching scene with conflicting labels
+47,near,0,Cs/Cs-N043.jpg,Sc/Sc-N315.jpg,Cs,Sc,exclude both: visually matching scene with conflicting labels
+48,near,0,Cs/Cs-N113.jpg,Cu/Cu-N088.jpg,Cs,Cu,exclude both: visually matching scene with conflicting labels
+49,near,0,Cs/Cs-N164.jpg,St/St-N165.jpg,Cs,St,exclude both: visually matching scene with conflicting labels
+50,near,0,Cs/Cs-N173.jpg,Cu/Cu-N086.jpg,Cs,Cu,exclude both: visually matching scene with conflicting labels
+51,near,0,Cu/Cu-N021.jpg,Sc/Sc-N277.jpg,Cu,Sc,exclude both: visually matching scene with conflicting labels
+52,near,0,Ns/Ns-N004.jpg,St/St-N021.jpg,Ns,St,exclude both: visually matching scene with conflicting labels
+53,near,0,Ns/Ns-N006.jpg,St/St-N047.jpg,Ns,St,exclude both: visually matching scene with conflicting labels
+54,near,0,Ns/Ns-N009.jpg,Sc/Sc-N189.jpg,Ns,Sc,exclude both: visually matching scene with conflicting labels
+55,near,0,Ns/Ns-N022.jpg,Sc/Sc-N284.jpg,Ns,Sc,exclude both: visually matching scene with conflicting labels
+56,near,0,Ns/Ns-N025.jpg,Sc/Sc-N310.jpg,Ns,Sc,exclude both: visually matching scene with conflicting labels
+57,near,0,Ns/Ns-N026.jpg,Sc/Sc-N311.jpg,Ns,Sc,exclude both: visually matching scene with conflicting labels
+58,near,0,Ns/Ns-N039.jpg,St/St-N083.jpg,Ns,St,exclude both: visually matching scene with conflicting labels
+59,near,0,Ns/Ns-N064.jpg,St/St-N123.jpg,Ns,St,exclude both: visually matching scene with conflicting labels
+60,near,0,Ns/Ns-N067.jpg,St/St-N129.jpg,Ns,St,exclude both: visually matching scene with conflicting labels
+61,near,0,Ns/Ns-N093.jpg,St/St-N083.jpg,Ns,St,exclude both: visually matching scene with conflicting labels
+62,near,0,Ns/Ns-N112.jpg,St/St-N123.jpg,Ns,St,exclude both: visually matching scene with conflicting labels
+63,near,0,Ns/Ns-N175.jpg,St/St-N185.jpg,Ns,St,exclude both: visually matching scene with conflicting labels
+64,near,0,Sc/Sc-N272.jpg,St/St-N054.jpg,Sc,St,exclude both: visually matching scene with conflicting labels
+65,near,2,Ac/Ac-N006.jpg,As/As-N014.jpg,Ac,As,exclude both: visually matching scene with conflicting labels
+66,near,2,Ac/Ac-N058.jpg,Cc/Cc-N032.jpg,Ac,Cc,exclude both: visually matching scene with conflicting labels
+67,near,2,Ac/Ac-N059.jpg,Cc/Cc-N033.jpg,Ac,Cc,exclude both: visually matching scene with conflicting labels
+68,near,2,Ac/Ac-N154.jpg,Cc/Cc-N046.jpg,Ac,Cc,exclude both: visually matching scene with conflicting labels
+69,near,2,Ac/Ac-N171.jpg,Cc/Cc-N109.jpg,Ac,Cc,exclude both: visually matching scene with conflicting labels
+70,near,2,Ac/Ac-N208.jpg,Ns/Ns-N137.jpg,Ac,Ns,exclude both: visually matching scene with conflicting labels
+71,near,2,As/As-N003.jpg,Sc/Sc-N145.jpg,As,Sc,exclude both: visually matching scene with conflicting labels
+72,near,2,As/As-N010.jpg,Sc/Sc-N099.jpg,As,Sc,exclude both: visually matching scene with conflicting labels
+73,near,2,As/As-N028.jpg,Ci/Ci-N003.jpg,As,Ci,exclude both: visually matching scene with conflicting labels
+74,near,2,As/As-N043.jpg,Cs/Cs-N114.jpg,As,Cs,exclude both: visually matching scene with conflicting labels
+75,near,2,As/As-N092.jpg,Cs/Cs-N124.jpg,As,Cs,exclude both: visually matching scene with conflicting labels
+76,near,2,As/As-N093.jpg,Cs/Cs-N125.jpg,As,Cs,exclude both: visually matching scene with conflicting labels
+77,near,2,As/As-N136.jpg,Ns/Ns-N100.jpg,As,Ns,exclude both: visually matching scene with conflicting labels
+78,near,2,As/As-N141.jpg,St/St-N171.jpg,As,St,exclude both: visually matching scene with conflicting labels
+79,near,2,As/As-N148.jpg,Cb/Cb-N019.jpg,As,Cb,exclude both: visually matching scene with conflicting labels
+80,near,2,As/As-N152.jpg,Cu/Cu-N008.jpg,As,Cu,exclude both: visually matching scene with conflicting labels
+81,near,2,Cb/Cb-N202.jpg,Sc/Sc-N030.jpg,Cb,Sc,exclude both: visually matching scene with conflicting labels
+82,near,2,Cb/Cb-N222.jpg,Cu/Cu-N048.jpg,Cb,Cu,exclude both: visually matching scene with conflicting labels
+83,near,2,Cb/Cb-N230.jpg,Cu/Cu-N058.jpg,Cb,Cu,exclude both: visually matching scene with conflicting labels
+84,near,2,Cc/Cc-N027.jpg,St/St-N125.jpg,Cc,St,exclude both: visually matching scene with conflicting labels
+85,near,2,Cc/Cc-N092.jpg,Ci/Ci-N059.jpg,Cc,Ci,exclude both: visually matching scene with conflicting labels
+86,near,2,Cc/Cc-N092.jpg,Cs/Cs-N136.jpg,Cc,Cs,exclude both: visually matching scene with conflicting labels
+87,near,2,Cc/Cc-N176.jpg,Cs/Cs-N234.jpg,Cc,Cs,exclude both: visually matching scene with conflicting labels
+88,near,2,Cc/Cc-N180.jpg,Cs/Cs-N241.jpg,Cc,Cs,exclude both: visually matching scene with conflicting labels
+89,near,2,Ci/Ci-N042.jpg,Sc/Sc-N030.jpg,Ci,Sc,exclude both: visually matching scene with conflicting labels
+90,near,2,Ci/Ci-N059.jpg,Cs/Cs-N136.jpg,Ci,Cs,exclude both: visually matching scene with conflicting labels
+91,near,2,Ci/Ci-N110.jpg,Ct/Ct-N066.jpg,Ci,Ct,retain unless separately excluded: not confirmed as same scene
+92,near,2,Cs/Cs-N004.jpg,Sc/Sc-N023.jpg,Cs,Sc,exclude both: visually matching scene with conflicting labels
+93,near,2,Cu/Cu-N004.jpg,Sc/Sc-N213.jpg,Cu,Sc,exclude both: visually matching scene with conflicting labels
+94,near,2,Cu/Cu-N018.jpg,St/St-N088.jpg,Cu,St,exclude both: visually matching scene with conflicting labels
+95,near,2,Ns/Ns-N001.jpg,St/St-N008.jpg,Ns,St,exclude both: visually matching scene with conflicting labels
+96,near,2,Ns/Ns-N003.jpg,St/St-N011.jpg,Ns,St,exclude both: visually matching scene with conflicting labels
+97,near,2,Ns/Ns-N038.jpg,St/St-N082.jpg,Ns,St,exclude both: visually matching scene with conflicting labels
+98,near,2,Ns/Ns-N040.jpg,St/St-N084.jpg,Ns,St,exclude both: visually matching scene with conflicting labels
+99,near,2,Ns/Ns-N056.jpg,St/St-N114.jpg,Ns,St,exclude both: visually matching scene with conflicting labels
+100,near,2,Ns/Ns-N060.jpg,St/St-N119.jpg,Ns,St,exclude both: visually matching scene with conflicting labels
+101,near,2,Ns/Ns-N062.jpg,St/St-N121.jpg,Ns,St,exclude both: visually matching scene with conflicting labels
+102,near,2,Ns/Ns-N063.jpg,St/St-N122.jpg,Ns,St,exclude both: visually matching scene with conflicting labels
+103,near,2,Ns/Ns-N066.jpg,St/St-N128.jpg,Ns,St,exclude both: visually matching scene with conflicting labels
+104,near,2,Ns/Ns-N177.jpg,St/St-N186.jpg,Ns,St,exclude both: visually matching scene with conflicting labels
+105,near,2,Ns/Ns-N206.jpg,Sc/Sc-N284.jpg,Ns,Sc,exclude both: visually matching scene with conflicting labels
+106,near,2,Sc/Sc-N007.jpg,St/St-N004.jpg,Sc,St,exclude both: visually matching scene with conflicting labels
+107,near,2,Sc/Sc-N120.jpg,St/St-N041.jpg,Sc,St,exclude both: visually matching scene with conflicting labels
+108,near,2,Sc/Sc-N142.jpg,St/St-N045.jpg,Sc,St,exclude both: visually matching scene with conflicting labels
+109,near,2,Sc/Sc-N259.jpg,St/St-N053.jpg,Sc,St,exclude both: visually matching scene with conflicting labels
+110,near,4,Ac/Ac-N005.jpg,Cu/Cu-N180.jpg,Ac,Cu,exclude both: visually matching scene with conflicting labels
+111,near,4,Ac/Ac-N023.jpg,Cu/Cu-N003.jpg,Ac,Cu,exclude both: visually matching scene with conflicting labels
+112,near,4,Ac/Ac-N155.jpg,Cc/Cc-N047.jpg,Ac,Cc,exclude both: visually matching scene with conflicting labels
+113,near,4,Ac/Ac-N171.jpg,Ns/Ns-N090.jpg,Ac,Ns,exclude both: visually matching scene with conflicting labels
+114,near,4,Ac/Ac-N183.jpg,Ns/Ns-N094.jpg,Ac,Ns,exclude both: visually matching scene with conflicting labels
+115,near,4,Ac/Ac-N186.jpg,As/As-N141.jpg,Ac,As,exclude both: visually matching scene with conflicting labels
+116,near,4,As/As-N108.jpg,Ns/Ns-N087.jpg,As,Ns,exclude both: visually matching scene with conflicting labels
+117,near,4,As/As-N111.jpg,Ci/Ci-N079.jpg,As,Ci,exclude both: visually matching scene with conflicting labels
+118,near,4,As/As-N111.jpg,Cs/Cs-N153.jpg,As,Cs,exclude both: visually matching scene with conflicting labels
+119,near,4,As/As-N134.jpg,Cs/Cs-N175.jpg,As,Cs,exclude both: visually matching scene with conflicting labels
+120,near,4,As/As-N137.jpg,Cc/Cc-N131.jpg,As,Cc,exclude both: visually matching scene with conflicting labels
+121,near,4,Cc/Cc-N026.jpg,St/St-N124.jpg,Cc,St,exclude both: visually matching scene with conflicting labels
+122,near,4,Cs/Cs-N016.jpg,Sc/Sc-N079.jpg,Cs,Sc,exclude both: visually matching scene with conflicting labels
+123,near,4,Ns/Ns-N011.jpg,Sc/Sc-N230.jpg,Ns,Sc,exclude both: visually matching scene with conflicting labels
+124,near,4,Ns/Ns-N012.jpg,Sc/Sc-N231.jpg,Ns,Sc,exclude both: visually matching scene with conflicting labels
+125,near,4,Ns/Ns-N058.jpg,St/St-N116.jpg,Ns,St,exclude both: visually matching scene with conflicting labels
+126,near,4,Ns/Ns-N059.jpg,St/St-N118.jpg,Ns,St,exclude both: visually matching scene with conflicting labels
+127,near,4,Ns/Ns-N061.jpg,St/St-N120.jpg,Ns,St,exclude both: visually matching scene with conflicting labels
+128,near,4,Sc/Sc-N117.jpg,St/St-N038.jpg,Sc,St,exclude both: visually matching scene with conflicting labels
+129,near,6,Ac/Ac-N186.jpg,St/St-N171.jpg,Ac,St,exclude both: visually matching scene with conflicting labels
+130,near,6,Ac/Ac-N216.jpg,St/St-N192.jpg,Ac,St,exclude both: visually matching scene with conflicting labels
+131,near,6,As/As-N112.jpg,Ci/Ci-N083.jpg,As,Ci,exclude both: visually matching scene with conflicting labels
+132,near,6,As/As-N112.jpg,Cs/Cs-N155.jpg,As,Cs,exclude both: visually matching scene with conflicting labels
+133,near,6,As/As-N139.jpg,St/St-N171.jpg,As,St,exclude both: visually matching scene with conflicting labels
+134,near,6,Cc/Cc-N027.jpg,Cs/Cs-N094.jpg,Cc,Cs,exclude both: visually matching scene with conflicting labels
+135,near,6,Cc/Cc-N109.jpg,Ns/Ns-N090.jpg,Cc,Ns,exclude both: visually matching scene with conflicting labels
+136,near,6,Cc/Cc-N121.jpg,Cs/Cs-N166.jpg,Cc,Cs,exclude both: visually matching scene with conflicting labels
+137,near,6,Cc/Cc-N148.jpg,St/St-N182.jpg,Cc,St,exclude both: visually matching scene with conflicting labels
+138,near,6,Cu/Cu-N177.jpg,Ns/Ns-N036.jpg,Cu,Ns,retain unless separately excluded: not confirmed as same scene
+139,near,6,Ns/Ns-N004.jpg,Sc/Sc-N044.jpg,Ns,Sc,exclude both: visually matching scene with conflicting labels
+140,near,6,Ns/Ns-N017.jpg,Sc/Sc-N005.jpg,Ns,Sc,retain unless separately excluded: not confirmed as same scene
+141,near,6,Ns/Ns-N057.jpg,St/St-N115.jpg,Ns,St,exclude both: visually matching scene with conflicting labels
+142,near,6,Ns/Ns-N065.jpg,St/St-N126.jpg,Ns,St,exclude both: visually matching scene with conflicting labels
+143,near,6,Sc/Sc-N044.jpg,St/St-N021.jpg,Sc,St,exclude both: visually matching scene with conflicting labels
+144,near,8,Cc/Cc-N020.jpg,Cs/Cs-N072.jpg,Cc,Cs,exclude both: visually matching scene with conflicting labels
+145,near,8,Cc/Cc-N062.jpg,Ct/Ct-N066.jpg,Cc,Ct,retain unless separately excluded: not confirmed as same scene
+146,near,8,Cs/Cs-N010.jpg,St/St-N023.jpg,Cs,St,exclude both: visually matching scene with conflicting labels
+147,near,8,Cs/Cs-N094.jpg,St/St-N125.jpg,Cs,St,exclude both: visually matching scene with conflicting labels
+148,near,8,Ct/Ct-N049.jpg,Sc/Sc-N318.jpg,Ct,Sc,retain unless separately excluded: not confirmed as same scene
+149,near,8,Ct/Ct-N095.jpg,Sc/Sc-N318.jpg,Ct,Sc,retain unless separately excluded: not confirmed as same scene
+150,near,8,Sc/Sc-N013.jpg,St/St-N012.jpg,Sc,St,exclude both: visually matching scene with conflicting labels
+151,near,8,Sc/Sc-N141.jpg,St/St-N044.jpg,Sc,St,exclude both: visually matching scene with conflicting labels
+152,near,8,Sc/Sc-N143.jpg,St/St-N046.jpg,Sc,St,exclude both: visually matching scene with conflicting labels
+153,near,10,Ac/Ac-N002.jpg,Cc/Cc-N244.jpg,Ac,Cc,retain unless separately excluded: not confirmed as same scene
+154,near,10,Ac/Ac-N017.jpg,Cs/Cs-N030.jpg,Ac,Cs,exclude both: visually matching scene with conflicting labels
+155,near,10,As/As-N068.jpg,Cc/Cc-N083.jpg,As,Cc,retain unless separately excluded: not confirmed as same scene
+156,near,10,Cb/Cb-N078.jpg,St/St-N060.jpg,Cb,St,retain unless separately excluded: not confirmed as same scene
+157,near,10,Cb/Cb-N116.jpg,Ci/Ci-N040.jpg,Cb,Ci,retain unless separately excluded: not confirmed as same scene
+158,near,10,Cc/Cc-N062.jpg,Ci/Ci-N110.jpg,Cc,Ci,retain unless separately excluded: not confirmed as same scene
+159,near,10,Cc/Cc-N075.jpg,Cs/Cs-N200.jpg,Cc,Cs,retain unless separately excluded: not confirmed as same scene
+160,near,10,Cc/Cc-N083.jpg,Ns/Ns-N266.jpg,Cc,Ns,retain unless separately excluded: not confirmed as same scene
+161,near,10,Cc/Cc-N087.jpg,Ct/Ct-N054.jpg,Cc,Ct,retain unless separately excluded: not confirmed as same scene
+162,near,10,Cc/Cc-N087.jpg,Ct/Ct-N081.jpg,Cc,Ct,retain unless separately excluded: not confirmed as same scene
+163,near,10,Cc/Cc-N177.jpg,Cs/Cs-N236.jpg,Cc,Cs,exclude both: visually matching scene with conflicting labels
+164,near,10,Cc/Cc-N245.jpg,Cs/Cs-N044.jpg,Cc,Cs,retain unless separately excluded: not confirmed as same scene
+165,near,10,Cs/Cs-N038.jpg,Sc/Sc-N034.jpg,Cs,Sc,retain unless separately excluded: not confirmed as same scene
+166,near,10,Ct/Ct-N066.jpg,Sc/Sc-N179.jpg,Ct,Sc,retain unless separately excluded: not confirmed as same scene
+167,near,10,Ct/Ct-N101.jpg,Ns/Ns-N047.jpg,Ct,Ns,retain unless separately excluded: not confirmed as same scene
+168,near,10,Cu/Cu-N028.jpg,St/St-N152.jpg,Cu,St,retain unless separately excluded: not confirmed as same scene
+169,near,10,Sc/Sc-N119.jpg,St/St-N039.jpg,Sc,St,exclude both: visually matching scene with conflicting labels
