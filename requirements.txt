@@ -1,7 +1,9 @@
-# Pin exact versions after your first successful run: run `pip freeze | grep -E "torch|torchvision|scikit-learn|numpy|matplotlib|pillow"`
-torch
-torchvision
-scikit-learn
-numpy
-matplotlib
-pillow
+# Versions used for the working training runs, pinned by P2.
+# Environment: Google Colab, Python 3.13.18, Tesla T4 GPU, CUDA 13.0.
+# In Colab the CUDA builds were used: torch 2.14.1+cu130, torchvision 0.29.1+cu130.
+torch==2.14.1
+torchvision==0.29.1
+scikit-learn==1.6.1
+numpy==2.4.6
+matplotlib==3.10.0
+pillow==13.0.0
