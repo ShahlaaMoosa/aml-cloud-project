@@ -1,0 +1,105 @@
+{
+  "dataset_fingerprint_sha256": "eb59d63375786db01805aec3143024ccc634c582be90db76cf5f120253e21812",
+  "images": 2543,
+  "exact_file_pairs": 17,
+  "exact_pixel_pairs": 0,
+  "near_pairs_by_distance": {
+    "0": 74,
+    "1": 0,
+    "2": 57,
+    "3": 0,
+    "4": 24,
+    "5": 0,
+    "6": 17,
+    "7": 0,
+    "8": 15,
+    "9": 0,
+    "10": 24
+  },
+  "cross_class_pairs": 169,
+  "mirrored_pairs": 20,
+  "threshold_table": [
+    {
+      "phash_dist": 0,
+      "multi_image_groups": 83,
+      "images_in_them": 170,
+      "largest_group": 3,
+      "cross_class_groups": 60
+    },
+    {
+      "phash_dist": 1,
+      "multi_image_groups": 83,
+      "images_in_them": 170,
+      "largest_group": 3,
+      "cross_class_groups": 60
+    },
+    {
+      "phash_dist": 2,
+      "multi_image_groups": 130,
+      "images_in_them": 269,
+      "largest_group": 3,
+      "cross_class_groups": 99
+    },
+    {
+      "phash_dist": 3,
+      "multi_image_groups": 130,
+      "images_in_them": 269,
+      "largest_group": 3,
+      "cross_class_groups": 99
+    },
+    {
+      "phash_dist": 4,
+      "multi_image_groups": 148,
+      "images_in_them": 309,
+      "largest_group": 4,
+      "cross_class_groups": 113
+    },
+    {
+      "phash_dist": 5,
+      "multi_image_groups": 148,
+      "images_in_them": 309,
+      "largest_group": 4,
+      "cross_class_groups": 113
+    },
+    {
+      "phash_dist": 6,
+      "multi_image_groups": 157,
+      "images_in_them": 330,
+      "largest_group": 4,
+      "cross_class_groups": 120
+    },
+    {
+      "phash_dist": 7,
+      "multi_image_groups": 157,
+      "images_in_them": 330,
+      "largest_group": 4,
+      "cross_class_groups": 120
+    },
+    {
+      "phash_dist": 8,
+      "multi_image_groups": 167,
+      "images_in_them": 353,
+      "largest_group": 4,
+      "cross_class_groups": 126
+    },
+    {
+      "phash_dist": 9,
+      "multi_image_groups": 167,
+      "images_in_them": 353,
+      "largest_group": 4,
+      "cross_class_groups": 126
+    },
+    {
+      "phash_dist": 10,
+      "multi_image_groups": 182,
+      "images_in_them": 389,
+      "largest_group": 4,
+      "cross_class_groups": 138
+    }
+  ],
+  "suggested_exclusions": 20,
+  "settings": {
+    "phash_dist": 6,
+    "review_max_dist": 10
+  }
+}
