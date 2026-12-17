@@ -1,19 +1,24 @@
+# Python virtual environment
+.venv/
+venv/
+
+# VS Code and editor settings
+.vscode/
+.idea/
+
 # Dataset files
 data/images/
 archive.zip
 
-# Python virtual environments
-.venv/
-venv/
-
 # Python cache files
 __pycache__/
 *.py[cod]
+
+# Test output images and cache
+test_outputs/
 .pytest_cache/
 
-# Editor and notebook files
-.vscode/
-.idea/
+# Jupyter checkpoints
 .ipynb_checkpoints/
 
 # Credentials and environment variables
