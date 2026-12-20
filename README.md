@@ -4,7 +4,7 @@ Classify ground-based sky images (CCSN dataset, 11 cloud types) with a pretraine
 **hybrid** where a Genetic Algorithm searches the training configuration. Compared against random search
 with the same evaluation budget, 3 seeds, identical splits.
 
-**Status: P1 data preparation complete; model training pending.** `src/train.py` has NOT been run end to end yet (needs torch + data): P2 must test it first.
+**Status: Completed.** The baseline ResNet-18 model, Genetic Algorithm (GA) optimization, and Random Search experiments have been completed. All experiments used the same dataset splits and were evaluated using the planned experimental settings. The results and analysis are available in the `results/` directory.
 
 ## Dataset
 
