@@ -4,7 +4,7 @@ Classify ground-based sky images (CCSN dataset, 11 cloud types) with a pretraine
 **hybrid** where a Genetic Algorithm searches the training configuration. Compared against random search
 with the same evaluation budget, 3 seeds, identical splits.
 
-**Status: Completed. The baseline ResNet-18 model, Genetic Algorithm (GA) optimization, and Random Search experiments have been completed. All experiments used the same dataset splits and were evaluated using the planned experimental settings. The results and analysis are available in the results/ directory.
+**Status: Completed.** The baseline ResNet-18 model, Genetic Algorithm (GA) optimization, and Random Search experiments have been completed. All experiments used the same dataset splits and were evaluated using the planned experimental settings. The results and analysis are available in the results/ directory.
 
 ## Dataset
 
@@ -119,7 +119,7 @@ python tests/test_metrics.py                      # metrics sanity check, no dat
 python scripts/run_final.py --name baseline --fake --epochs 1     # smoke test on fake images
 python scripts/run_ga.py --fake --pop 3 --gens 2 --epochs 1       # tiny GA smoke test
 python scripts/run_ga.py                          # real GA run
-python scripts/run_random.py                      # random search, same budget
+python scripts/run_random.py --evals 66 --seed 1  # random search, same budget as the GA (66 trainings)
 python scripts/run_final.py --name baseline
 python scripts/run_final.py --name ga     --config results/ga_main.json
 python scripts/run_final.py --name random --config results/random_main.json
@@ -144,4 +144,4 @@ python scripts/run_final.py --name random --config results/random_main.json
 5. Results go in `results/` as JSON (commit them). Report numbers are copied from these files.
 
 ## Seeds / versions
-Seeds: 0, 1, 2 (configs/experiment_settings.json). Pin versions in requirements.txt after the first working run.
+Seeds: 0, 1, 2 (configs/experiment_settings.json). Versions are pinned in requirements.txt (tested on Google Colab, Tesla T4, Python 3.13.18).
